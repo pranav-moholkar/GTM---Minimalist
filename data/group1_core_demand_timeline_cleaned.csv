@@ -1,0 +1,1306 @@
+date,raw_col,raw_val,keyword,interest_index,is_lt1,value_state,group,date_dt,year,month
+2021-12-05,Salicylic acid body wash: (India),0,Salicylic acid body wash,0.0,False,zero_interest,Group1_Core_Demand,2021-12-05,2021,12
+2021-12-12,Salicylic acid body wash: (India),7,Salicylic acid body wash,7.0,False,observed,Group1_Core_Demand,2021-12-12,2021,12
+2021-12-19,Salicylic acid body wash: (India),0,Salicylic acid body wash,0.0,False,zero_interest,Group1_Core_Demand,2021-12-19,2021,12
+2021-12-26,Salicylic acid body wash: (India),0,Salicylic acid body wash,0.0,False,zero_interest,Group1_Core_Demand,2021-12-26,2021,12
+2022-01-02,Salicylic acid body wash: (India),0,Salicylic acid body wash,0.0,False,zero_interest,Group1_Core_Demand,2022-01-02,2022,1
+2022-01-09,Salicylic acid body wash: (India),0,Salicylic acid body wash,0.0,False,zero_interest,Group1_Core_Demand,2022-01-09,2022,1
+2022-01-16,Salicylic acid body wash: (India),0,Salicylic acid body wash,0.0,False,zero_interest,Group1_Core_Demand,2022-01-16,2022,1
+2022-01-23,Salicylic acid body wash: (India),6,Salicylic acid body wash,6.0,False,observed,Group1_Core_Demand,2022-01-23,2022,1
+2022-01-30,Salicylic acid body wash: (India),6,Salicylic acid body wash,6.0,False,observed,Group1_Core_Demand,2022-01-30,2022,1
+2022-02-06,Salicylic acid body wash: (India),0,Salicylic acid body wash,0.0,False,zero_interest,Group1_Core_Demand,2022-02-06,2022,2
+2022-02-13,Salicylic acid body wash: (India),7,Salicylic acid body wash,7.0,False,observed,Group1_Core_Demand,2022-02-13,2022,2
+2022-02-20,Salicylic acid body wash: (India),5,Salicylic acid body wash,5.0,False,observed,Group1_Core_Demand,2022-02-20,2022,2
+2022-02-27,Salicylic acid body wash: (India),4,Salicylic acid body wash,4.0,False,observed,Group1_Core_Demand,2022-02-27,2022,2
+2022-03-06,Salicylic acid body wash: (India),6,Salicylic acid body wash,6.0,False,observed,Group1_Core_Demand,2022-03-06,2022,3
+2022-03-13,Salicylic acid body wash: (India),7,Salicylic acid body wash,7.0,False,observed,Group1_Core_Demand,2022-03-13,2022,3
+2022-03-20,Salicylic acid body wash: (India),6,Salicylic acid body wash,6.0,False,observed,Group1_Core_Demand,2022-03-20,2022,3
+2022-03-27,Salicylic acid body wash: (India),5,Salicylic acid body wash,5.0,False,observed,Group1_Core_Demand,2022-03-27,2022,3
+2022-04-03,Salicylic acid body wash: (India),5,Salicylic acid body wash,5.0,False,observed,Group1_Core_Demand,2022-04-03,2022,4
+2022-04-10,Salicylic acid body wash: (India),7,Salicylic acid body wash,7.0,False,observed,Group1_Core_Demand,2022-04-10,2022,4
+2022-04-17,Salicylic acid body wash: (India),12,Salicylic acid body wash,12.0,False,observed,Group1_Core_Demand,2022-04-17,2022,4
+2022-04-24,Salicylic acid body wash: (India),10,Salicylic acid body wash,10.0,False,observed,Group1_Core_Demand,2022-04-24,2022,4
+2022-05-01,Salicylic acid body wash: (India),10,Salicylic acid body wash,10.0,False,observed,Group1_Core_Demand,2022-05-01,2022,5
+2022-05-08,Salicylic acid body wash: (India),11,Salicylic acid body wash,11.0,False,observed,Group1_Core_Demand,2022-05-08,2022,5
+2022-05-15,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2022-05-15,2022,5
+2022-05-22,Salicylic acid body wash: (India),12,Salicylic acid body wash,12.0,False,observed,Group1_Core_Demand,2022-05-22,2022,5
+2022-05-29,Salicylic acid body wash: (India),12,Salicylic acid body wash,12.0,False,observed,Group1_Core_Demand,2022-05-29,2022,5
+2022-06-05,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2022-06-05,2022,6
+2022-06-12,Salicylic acid body wash: (India),11,Salicylic acid body wash,11.0,False,observed,Group1_Core_Demand,2022-06-12,2022,6
+2022-06-19,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2022-06-19,2022,6
+2022-06-26,Salicylic acid body wash: (India),15,Salicylic acid body wash,15.0,False,observed,Group1_Core_Demand,2022-06-26,2022,6
+2022-07-03,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2022-07-03,2022,7
+2022-07-10,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2022-07-10,2022,7
+2022-07-17,Salicylic acid body wash: (India),12,Salicylic acid body wash,12.0,False,observed,Group1_Core_Demand,2022-07-17,2022,7
+2022-07-24,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2022-07-24,2022,7
+2022-07-31,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2022-07-31,2022,7
+2022-08-07,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2022-08-07,2022,8
+2022-08-14,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2022-08-14,2022,8
+2022-08-21,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2022-08-21,2022,8
+2022-08-28,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2022-08-28,2022,8
+2022-09-04,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2022-09-04,2022,9
+2022-09-11,Salicylic acid body wash: (India),15,Salicylic acid body wash,15.0,False,observed,Group1_Core_Demand,2022-09-11,2022,9
+2022-09-18,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2022-09-18,2022,9
+2022-09-25,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2022-09-25,2022,9
+2022-10-02,Salicylic acid body wash: (India),11,Salicylic acid body wash,11.0,False,observed,Group1_Core_Demand,2022-10-02,2022,10
+2022-10-09,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2022-10-09,2022,10
+2022-10-16,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2022-10-16,2022,10
+2022-10-23,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2022-10-23,2022,10
+2022-10-30,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2022-10-30,2022,10
+2022-11-06,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2022-11-06,2022,11
+2022-11-13,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2022-11-13,2022,11
+2022-11-20,Salicylic acid body wash: (India),10,Salicylic acid body wash,10.0,False,observed,Group1_Core_Demand,2022-11-20,2022,11
+2022-11-27,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2022-11-27,2022,11
+2022-12-04,Salicylic acid body wash: (India),12,Salicylic acid body wash,12.0,False,observed,Group1_Core_Demand,2022-12-04,2022,12
+2022-12-11,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2022-12-11,2022,12
+2022-12-18,Salicylic acid body wash: (India),11,Salicylic acid body wash,11.0,False,observed,Group1_Core_Demand,2022-12-18,2022,12
+2022-12-25,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2022-12-25,2022,12
+2023-01-01,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2023-01-01,2023,1
+2023-01-08,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2023-01-08,2023,1
+2023-01-15,Salicylic acid body wash: (India),10,Salicylic acid body wash,10.0,False,observed,Group1_Core_Demand,2023-01-15,2023,1
+2023-01-22,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2023-01-22,2023,1
+2023-01-29,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2023-01-29,2023,1
+2023-02-05,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2023-02-05,2023,2
+2023-02-12,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2023-02-12,2023,2
+2023-02-19,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2023-02-19,2023,2
+2023-02-26,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2023-02-26,2023,2
+2023-03-05,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2023-03-05,2023,3
+2023-03-12,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2023-03-12,2023,3
+2023-03-19,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2023-03-19,2023,3
+2023-03-26,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2023-03-26,2023,3
+2023-04-02,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2023-04-02,2023,4
+2023-04-09,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2023-04-09,2023,4
+2023-04-16,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2023-04-16,2023,4
+2023-04-23,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2023-04-23,2023,4
+2023-04-30,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2023-04-30,2023,4
+2023-05-07,Salicylic acid body wash: (India),15,Salicylic acid body wash,15.0,False,observed,Group1_Core_Demand,2023-05-07,2023,5
+2023-05-14,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2023-05-14,2023,5
+2023-05-21,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2023-05-21,2023,5
+2023-05-28,Salicylic acid body wash: (India),15,Salicylic acid body wash,15.0,False,observed,Group1_Core_Demand,2023-05-28,2023,5
+2023-06-04,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2023-06-04,2023,6
+2023-06-11,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2023-06-11,2023,6
+2023-06-18,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2023-06-18,2023,6
+2023-06-25,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2023-06-25,2023,6
+2023-07-02,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2023-07-02,2023,7
+2023-07-09,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2023-07-09,2023,7
+2023-07-16,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2023-07-16,2023,7
+2023-07-23,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2023-07-23,2023,7
+2023-07-30,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2023-07-30,2023,7
+2023-08-06,Salicylic acid body wash: (India),27,Salicylic acid body wash,27.0,False,observed,Group1_Core_Demand,2023-08-06,2023,8
+2023-08-13,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2023-08-13,2023,8
+2023-08-20,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2023-08-20,2023,8
+2023-08-27,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2023-08-27,2023,8
+2023-09-03,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2023-09-03,2023,9
+2023-09-10,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2023-09-10,2023,9
+2023-09-17,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2023-09-17,2023,9
+2023-09-24,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2023-09-24,2023,9
+2023-10-01,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2023-10-01,2023,10
+2023-10-08,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2023-10-08,2023,10
+2023-10-15,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2023-10-15,2023,10
+2023-10-22,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2023-10-22,2023,10
+2023-10-29,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2023-10-29,2023,10
+2023-11-05,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2023-11-05,2023,11
+2023-11-12,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2023-11-12,2023,11
+2023-11-19,Salicylic acid body wash: (India),15,Salicylic acid body wash,15.0,False,observed,Group1_Core_Demand,2023-11-19,2023,11
+2023-11-26,Salicylic acid body wash: (India),12,Salicylic acid body wash,12.0,False,observed,Group1_Core_Demand,2023-11-26,2023,11
+2023-12-03,Salicylic acid body wash: (India),15,Salicylic acid body wash,15.0,False,observed,Group1_Core_Demand,2023-12-03,2023,12
+2023-12-10,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2023-12-10,2023,12
+2023-12-17,Salicylic acid body wash: (India),15,Salicylic acid body wash,15.0,False,observed,Group1_Core_Demand,2023-12-17,2023,12
+2023-12-24,Salicylic acid body wash: (India),12,Salicylic acid body wash,12.0,False,observed,Group1_Core_Demand,2023-12-24,2023,12
+2023-12-31,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2023-12-31,2023,12
+2024-01-07,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2024-01-07,2024,1
+2024-01-14,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2024-01-14,2024,1
+2024-01-21,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2024-01-21,2024,1
+2024-01-28,Salicylic acid body wash: (India),11,Salicylic acid body wash,11.0,False,observed,Group1_Core_Demand,2024-01-28,2024,1
+2024-02-04,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2024-02-04,2024,2
+2024-02-11,Salicylic acid body wash: (India),11,Salicylic acid body wash,11.0,False,observed,Group1_Core_Demand,2024-02-11,2024,2
+2024-02-18,Salicylic acid body wash: (India),12,Salicylic acid body wash,12.0,False,observed,Group1_Core_Demand,2024-02-18,2024,2
+2024-02-25,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2024-02-25,2024,2
+2024-03-03,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2024-03-03,2024,3
+2024-03-10,Salicylic acid body wash: (India),15,Salicylic acid body wash,15.0,False,observed,Group1_Core_Demand,2024-03-10,2024,3
+2024-03-17,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2024-03-17,2024,3
+2024-03-24,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2024-03-24,2024,3
+2024-03-31,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2024-03-31,2024,3
+2024-04-07,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2024-04-07,2024,4
+2024-04-14,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2024-04-14,2024,4
+2024-04-21,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2024-04-21,2024,4
+2024-04-28,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2024-04-28,2024,4
+2024-05-05,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2024-05-05,2024,5
+2024-05-12,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2024-05-12,2024,5
+2024-05-19,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2024-05-19,2024,5
+2024-05-26,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2024-05-26,2024,5
+2024-06-02,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2024-06-02,2024,6
+2024-06-09,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2024-06-09,2024,6
+2024-06-16,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2024-06-16,2024,6
+2024-06-23,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2024-06-23,2024,6
+2024-06-30,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2024-06-30,2024,6
+2024-07-07,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2024-07-07,2024,7
+2024-07-14,Salicylic acid body wash: (India),23,Salicylic acid body wash,23.0,False,observed,Group1_Core_Demand,2024-07-14,2024,7
+2024-07-21,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2024-07-21,2024,7
+2024-07-28,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2024-07-28,2024,7
+2024-08-04,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2024-08-04,2024,8
+2024-08-11,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2024-08-11,2024,8
+2024-08-18,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2024-08-18,2024,8
+2024-08-25,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2024-08-25,2024,8
+2024-09-01,Salicylic acid body wash: (India),29,Salicylic acid body wash,29.0,False,observed,Group1_Core_Demand,2024-09-01,2024,9
+2024-09-08,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2024-09-08,2024,9
+2024-09-15,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2024-09-15,2024,9
+2024-09-22,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2024-09-22,2024,9
+2024-09-29,Salicylic acid body wash: (India),24,Salicylic acid body wash,24.0,False,observed,Group1_Core_Demand,2024-09-29,2024,9
+2024-10-06,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2024-10-06,2024,10
+2024-10-13,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2024-10-13,2024,10
+2024-10-20,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2024-10-20,2024,10
+2024-10-27,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2024-10-27,2024,10
+2024-11-03,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2024-11-03,2024,11
+2024-11-10,Salicylic acid body wash: (India),17,Salicylic acid body wash,17.0,False,observed,Group1_Core_Demand,2024-11-10,2024,11
+2024-11-17,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2024-11-17,2024,11
+2024-11-24,Salicylic acid body wash: (India),11,Salicylic acid body wash,11.0,False,observed,Group1_Core_Demand,2024-11-24,2024,11
+2024-12-01,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2024-12-01,2024,12
+2024-12-08,Salicylic acid body wash: (India),16,Salicylic acid body wash,16.0,False,observed,Group1_Core_Demand,2024-12-08,2024,12
+2024-12-15,Salicylic acid body wash: (India),13,Salicylic acid body wash,13.0,False,observed,Group1_Core_Demand,2024-12-15,2024,12
+2024-12-22,Salicylic acid body wash: (India),15,Salicylic acid body wash,15.0,False,observed,Group1_Core_Demand,2024-12-22,2024,12
+2024-12-29,Salicylic acid body wash: (India),11,Salicylic acid body wash,11.0,False,observed,Group1_Core_Demand,2024-12-29,2024,12
+2025-01-05,Salicylic acid body wash: (India),15,Salicylic acid body wash,15.0,False,observed,Group1_Core_Demand,2025-01-05,2025,1
+2025-01-12,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2025-01-12,2025,1
+2025-01-19,Salicylic acid body wash: (India),15,Salicylic acid body wash,15.0,False,observed,Group1_Core_Demand,2025-01-19,2025,1
+2025-01-26,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2025-01-26,2025,1
+2025-02-02,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2025-02-02,2025,2
+2025-02-09,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2025-02-09,2025,2
+2025-02-16,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2025-02-16,2025,2
+2025-02-23,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2025-02-23,2025,2
+2025-03-02,Salicylic acid body wash: (India),25,Salicylic acid body wash,25.0,False,observed,Group1_Core_Demand,2025-03-02,2025,3
+2025-03-09,Salicylic acid body wash: (India),28,Salicylic acid body wash,28.0,False,observed,Group1_Core_Demand,2025-03-09,2025,3
+2025-03-16,Salicylic acid body wash: (India),27,Salicylic acid body wash,27.0,False,observed,Group1_Core_Demand,2025-03-16,2025,3
+2025-03-23,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2025-03-23,2025,3
+2025-03-30,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2025-03-30,2025,3
+2025-04-06,Salicylic acid body wash: (India),26,Salicylic acid body wash,26.0,False,observed,Group1_Core_Demand,2025-04-06,2025,4
+2025-04-13,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2025-04-13,2025,4
+2025-04-20,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2025-04-20,2025,4
+2025-04-27,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2025-04-27,2025,4
+2025-05-04,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2025-05-04,2025,5
+2025-05-11,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2025-05-11,2025,5
+2025-05-18,Salicylic acid body wash: (India),26,Salicylic acid body wash,26.0,False,observed,Group1_Core_Demand,2025-05-18,2025,5
+2025-05-25,Salicylic acid body wash: (India),23,Salicylic acid body wash,23.0,False,observed,Group1_Core_Demand,2025-05-25,2025,5
+2025-06-01,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2025-06-01,2025,6
+2025-06-08,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2025-06-08,2025,6
+2025-06-15,Salicylic acid body wash: (India),26,Salicylic acid body wash,26.0,False,observed,Group1_Core_Demand,2025-06-15,2025,6
+2025-06-22,Salicylic acid body wash: (India),25,Salicylic acid body wash,25.0,False,observed,Group1_Core_Demand,2025-06-22,2025,6
+2025-06-29,Salicylic acid body wash: (India),26,Salicylic acid body wash,26.0,False,observed,Group1_Core_Demand,2025-06-29,2025,6
+2025-07-06,Salicylic acid body wash: (India),27,Salicylic acid body wash,27.0,False,observed,Group1_Core_Demand,2025-07-06,2025,7
+2025-07-13,Salicylic acid body wash: (India),25,Salicylic acid body wash,25.0,False,observed,Group1_Core_Demand,2025-07-13,2025,7
+2025-07-20,Salicylic acid body wash: (India),25,Salicylic acid body wash,25.0,False,observed,Group1_Core_Demand,2025-07-20,2025,7
+2025-07-27,Salicylic acid body wash: (India),30,Salicylic acid body wash,30.0,False,observed,Group1_Core_Demand,2025-07-27,2025,7
+2025-08-03,Salicylic acid body wash: (India),24,Salicylic acid body wash,24.0,False,observed,Group1_Core_Demand,2025-08-03,2025,8
+2025-08-10,Salicylic acid body wash: (India),23,Salicylic acid body wash,23.0,False,observed,Group1_Core_Demand,2025-08-10,2025,8
+2025-08-17,Salicylic acid body wash: (India),23,Salicylic acid body wash,23.0,False,observed,Group1_Core_Demand,2025-08-17,2025,8
+2025-08-24,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2025-08-24,2025,8
+2025-08-31,Salicylic acid body wash: (India),14,Salicylic acid body wash,14.0,False,observed,Group1_Core_Demand,2025-08-31,2025,8
+2025-09-07,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2025-09-07,2025,9
+2025-09-14,Salicylic acid body wash: (India),19,Salicylic acid body wash,19.0,False,observed,Group1_Core_Demand,2025-09-14,2025,9
+2025-09-21,Salicylic acid body wash: (India),24,Salicylic acid body wash,24.0,False,observed,Group1_Core_Demand,2025-09-21,2025,9
+2025-09-28,Salicylic acid body wash: (India),23,Salicylic acid body wash,23.0,False,observed,Group1_Core_Demand,2025-09-28,2025,9
+2025-10-05,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2025-10-05,2025,10
+2025-10-12,Salicylic acid body wash: (India),18,Salicylic acid body wash,18.0,False,observed,Group1_Core_Demand,2025-10-12,2025,10
+2025-10-19,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2025-10-19,2025,10
+2025-10-26,Salicylic acid body wash: (India),25,Salicylic acid body wash,25.0,False,observed,Group1_Core_Demand,2025-10-26,2025,10
+2025-11-02,Salicylic acid body wash: (India),26,Salicylic acid body wash,26.0,False,observed,Group1_Core_Demand,2025-11-02,2025,11
+2025-11-09,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2025-11-09,2025,11
+2025-11-16,Salicylic acid body wash: (India),30,Salicylic acid body wash,30.0,False,observed,Group1_Core_Demand,2025-11-16,2025,11
+2025-11-23,Salicylic acid body wash: (India),26,Salicylic acid body wash,26.0,False,observed,Group1_Core_Demand,2025-11-23,2025,11
+2025-11-30,Salicylic acid body wash: (India),23,Salicylic acid body wash,23.0,False,observed,Group1_Core_Demand,2025-11-30,2025,11
+2025-12-07,Salicylic acid body wash: (India),29,Salicylic acid body wash,29.0,False,observed,Group1_Core_Demand,2025-12-07,2025,12
+2025-12-14,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2025-12-14,2025,12
+2025-12-21,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2025-12-21,2025,12
+2025-12-28,Salicylic acid body wash: (India),23,Salicylic acid body wash,23.0,False,observed,Group1_Core_Demand,2025-12-28,2025,12
+2026-01-04,Salicylic acid body wash: (India),24,Salicylic acid body wash,24.0,False,observed,Group1_Core_Demand,2026-01-04,2026,1
+2026-01-11,Salicylic acid body wash: (India),23,Salicylic acid body wash,23.0,False,observed,Group1_Core_Demand,2026-01-11,2026,1
+2026-01-18,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2026-01-18,2026,1
+2026-01-25,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2026-01-25,2026,1
+2026-02-01,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2026-02-01,2026,2
+2026-02-08,Salicylic acid body wash: (India),27,Salicylic acid body wash,27.0,False,observed,Group1_Core_Demand,2026-02-08,2026,2
+2026-02-15,Salicylic acid body wash: (India),30,Salicylic acid body wash,30.0,False,observed,Group1_Core_Demand,2026-02-15,2026,2
+2026-02-22,Salicylic acid body wash: (India),32,Salicylic acid body wash,32.0,False,observed,Group1_Core_Demand,2026-02-22,2026,2
+2026-03-01,Salicylic acid body wash: (India),41,Salicylic acid body wash,41.0,False,observed,Group1_Core_Demand,2026-03-01,2026,3
+2026-03-08,Salicylic acid body wash: (India),43,Salicylic acid body wash,43.0,False,observed,Group1_Core_Demand,2026-03-08,2026,3
+2026-03-15,Salicylic acid body wash: (India),41,Salicylic acid body wash,41.0,False,observed,Group1_Core_Demand,2026-03-15,2026,3
+2026-03-22,Salicylic acid body wash: (India),40,Salicylic acid body wash,40.0,False,observed,Group1_Core_Demand,2026-03-22,2026,3
+2026-03-29,Salicylic acid body wash: (India),42,Salicylic acid body wash,42.0,False,observed,Group1_Core_Demand,2026-03-29,2026,3
+2026-04-05,Salicylic acid body wash: (India),36,Salicylic acid body wash,36.0,False,observed,Group1_Core_Demand,2026-04-05,2026,4
+2026-04-12,Salicylic acid body wash: (India),33,Salicylic acid body wash,33.0,False,observed,Group1_Core_Demand,2026-04-12,2026,4
+2026-04-19,Salicylic acid body wash: (India),37,Salicylic acid body wash,37.0,False,observed,Group1_Core_Demand,2026-04-19,2026,4
+2026-04-26,Salicylic acid body wash: (India),31,Salicylic acid body wash,31.0,False,observed,Group1_Core_Demand,2026-04-26,2026,4
+2026-05-03,Salicylic acid body wash: (India),31,Salicylic acid body wash,31.0,False,observed,Group1_Core_Demand,2026-05-03,2026,5
+2026-05-10,Salicylic acid body wash: (India),31,Salicylic acid body wash,31.0,False,observed,Group1_Core_Demand,2026-05-10,2026,5
+2026-05-17,Salicylic acid body wash: (India),39,Salicylic acid body wash,39.0,False,observed,Group1_Core_Demand,2026-05-17,2026,5
+2026-05-24,Salicylic acid body wash: (India),37,Salicylic acid body wash,37.0,False,observed,Group1_Core_Demand,2026-05-24,2026,5
+2026-05-31,Salicylic acid body wash: (India),33,Salicylic acid body wash,33.0,False,observed,Group1_Core_Demand,2026-05-31,2026,5
+2026-06-07,Salicylic acid body wash: (India),35,Salicylic acid body wash,35.0,False,observed,Group1_Core_Demand,2026-06-07,2026,6
+2026-06-14,Salicylic acid body wash: (India),34,Salicylic acid body wash,34.0,False,observed,Group1_Core_Demand,2026-06-14,2026,6
+2026-06-21,Salicylic acid body wash: (India),34,Salicylic acid body wash,34.0,False,observed,Group1_Core_Demand,2026-06-21,2026,6
+2026-06-28,Salicylic acid body wash: (India),40,Salicylic acid body wash,40.0,False,observed,Group1_Core_Demand,2026-06-28,2026,6
+2026-07-05,Salicylic acid body wash: (India),35,Salicylic acid body wash,35.0,False,observed,Group1_Core_Demand,2026-07-05,2026,7
+2026-07-12,Salicylic acid body wash: (India),30,Salicylic acid body wash,30.0,False,observed,Group1_Core_Demand,2026-07-12,2026,7
+2026-07-19,Salicylic acid body wash: (India),33,Salicylic acid body wash,33.0,False,observed,Group1_Core_Demand,2026-07-19,2026,7
+2026-07-26,Salicylic acid body wash: (India),28,Salicylic acid body wash,28.0,False,observed,Group1_Core_Demand,2026-07-26,2026,7
+2026-08-02,Salicylic acid body wash: (India),28,Salicylic acid body wash,28.0,False,observed,Group1_Core_Demand,2026-08-02,2026,8
+2026-08-09,Salicylic acid body wash: (India),32,Salicylic acid body wash,32.0,False,observed,Group1_Core_Demand,2026-08-09,2026,8
+2026-08-16,Salicylic acid body wash: (India),25,Salicylic acid body wash,25.0,False,observed,Group1_Core_Demand,2026-08-16,2026,8
+2026-08-23,Salicylic acid body wash: (India),27,Salicylic acid body wash,27.0,False,observed,Group1_Core_Demand,2026-08-23,2026,8
+2026-08-30,Salicylic acid body wash: (India),34,Salicylic acid body wash,34.0,False,observed,Group1_Core_Demand,2026-08-30,2026,8
+2026-09-06,Salicylic acid body wash: (India),31,Salicylic acid body wash,31.0,False,observed,Group1_Core_Demand,2026-09-06,2026,9
+2026-09-13,Salicylic acid body wash: (India),28,Salicylic acid body wash,28.0,False,observed,Group1_Core_Demand,2026-09-13,2026,9
+2026-09-20,Salicylic acid body wash: (India),28,Salicylic acid body wash,28.0,False,observed,Group1_Core_Demand,2026-09-20,2026,9
+2026-09-27,Salicylic acid body wash: (India),30,Salicylic acid body wash,30.0,False,observed,Group1_Core_Demand,2026-09-27,2026,9
+2026-10-04,Salicylic acid body wash: (India),28,Salicylic acid body wash,28.0,False,observed,Group1_Core_Demand,2026-10-04,2026,10
+2026-10-11,Salicylic acid body wash: (India),27,Salicylic acid body wash,27.0,False,observed,Group1_Core_Demand,2026-10-11,2026,10
+2026-10-18,Salicylic acid body wash: (India),29,Salicylic acid body wash,29.0,False,observed,Group1_Core_Demand,2026-10-18,2026,10
+2026-10-25,Salicylic acid body wash: (India),21,Salicylic acid body wash,21.0,False,observed,Group1_Core_Demand,2026-10-25,2026,10
+2026-11-01,Salicylic acid body wash: (India),20,Salicylic acid body wash,20.0,False,observed,Group1_Core_Demand,2026-11-01,2026,11
+2026-11-08,Salicylic acid body wash: (India),24,Salicylic acid body wash,24.0,False,observed,Group1_Core_Demand,2026-11-08,2026,11
+2026-11-15,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2026-11-15,2026,11
+2026-11-22,Salicylic acid body wash: (India),22,Salicylic acid body wash,22.0,False,observed,Group1_Core_Demand,2026-11-22,2026,11
+2026-11-29,Salicylic acid body wash: (India),23,Salicylic acid body wash,23.0,False,observed,Group1_Core_Demand,2026-11-29,2026,11
+2021-12-05,Body acne: (India),30,Body acne,30.0,False,observed,Group1_Core_Demand,2021-12-05,2021,12
+2021-12-12,Body acne: (India),30,Body acne,30.0,False,observed,Group1_Core_Demand,2021-12-12,2021,12
+2021-12-19,Body acne: (India),34,Body acne,34.0,False,observed,Group1_Core_Demand,2021-12-19,2021,12
+2021-12-26,Body acne: (India),33,Body acne,33.0,False,observed,Group1_Core_Demand,2021-12-26,2021,12
+2022-01-02,Body acne: (India),33,Body acne,33.0,False,observed,Group1_Core_Demand,2022-01-02,2022,1
+2022-01-09,Body acne: (India),32,Body acne,32.0,False,observed,Group1_Core_Demand,2022-01-09,2022,1
+2022-01-16,Body acne: (India),37,Body acne,37.0,False,observed,Group1_Core_Demand,2022-01-16,2022,1
+2022-01-23,Body acne: (India),42,Body acne,42.0,False,observed,Group1_Core_Demand,2022-01-23,2022,1
+2022-01-30,Body acne: (India),39,Body acne,39.0,False,observed,Group1_Core_Demand,2022-01-30,2022,1
+2022-02-06,Body acne: (India),46,Body acne,46.0,False,observed,Group1_Core_Demand,2022-02-06,2022,2
+2022-02-13,Body acne: (India),44,Body acne,44.0,False,observed,Group1_Core_Demand,2022-02-13,2022,2
+2022-02-20,Body acne: (India),45,Body acne,45.0,False,observed,Group1_Core_Demand,2022-02-20,2022,2
+2022-02-27,Body acne: (India),44,Body acne,44.0,False,observed,Group1_Core_Demand,2022-02-27,2022,2
+2022-03-06,Body acne: (India),35,Body acne,35.0,False,observed,Group1_Core_Demand,2022-03-06,2022,3
+2022-03-13,Body acne: (India),40,Body acne,40.0,False,observed,Group1_Core_Demand,2022-03-13,2022,3
+2022-03-20,Body acne: (India),41,Body acne,41.0,False,observed,Group1_Core_Demand,2022-03-20,2022,3
+2022-03-27,Body acne: (India),37,Body acne,37.0,False,observed,Group1_Core_Demand,2022-03-27,2022,3
+2022-04-03,Body acne: (India),38,Body acne,38.0,False,observed,Group1_Core_Demand,2022-04-03,2022,4
+2022-04-10,Body acne: (India),35,Body acne,35.0,False,observed,Group1_Core_Demand,2022-04-10,2022,4
+2022-04-17,Body acne: (India),41,Body acne,41.0,False,observed,Group1_Core_Demand,2022-04-17,2022,4
+2022-04-24,Body acne: (India),40,Body acne,40.0,False,observed,Group1_Core_Demand,2022-04-24,2022,4
+2022-05-01,Body acne: (India),39,Body acne,39.0,False,observed,Group1_Core_Demand,2022-05-01,2022,5
+2022-05-08,Body acne: (India),40,Body acne,40.0,False,observed,Group1_Core_Demand,2022-05-08,2022,5
+2022-05-15,Body acne: (India),36,Body acne,36.0,False,observed,Group1_Core_Demand,2022-05-15,2022,5
+2022-05-22,Body acne: (India),43,Body acne,43.0,False,observed,Group1_Core_Demand,2022-05-22,2022,5
+2022-05-29,Body acne: (India),42,Body acne,42.0,False,observed,Group1_Core_Demand,2022-05-29,2022,5
+2022-06-05,Body acne: (India),47,Body acne,47.0,False,observed,Group1_Core_Demand,2022-06-05,2022,6
+2022-06-12,Body acne: (India),42,Body acne,42.0,False,observed,Group1_Core_Demand,2022-06-12,2022,6
+2022-06-19,Body acne: (India),42,Body acne,42.0,False,observed,Group1_Core_Demand,2022-06-19,2022,6
+2022-06-26,Body acne: (India),39,Body acne,39.0,False,observed,Group1_Core_Demand,2022-06-26,2022,6
+2022-07-03,Body acne: (India),41,Body acne,41.0,False,observed,Group1_Core_Demand,2022-07-03,2022,7
+2022-07-10,Body acne: (India),40,Body acne,40.0,False,observed,Group1_Core_Demand,2022-07-10,2022,7
+2022-07-17,Body acne: (India),42,Body acne,42.0,False,observed,Group1_Core_Demand,2022-07-17,2022,7
+2022-07-24,Body acne: (India),49,Body acne,49.0,False,observed,Group1_Core_Demand,2022-07-24,2022,7
+2022-07-31,Body acne: (India),47,Body acne,47.0,False,observed,Group1_Core_Demand,2022-07-31,2022,7
+2022-08-07,Body acne: (India),49,Body acne,49.0,False,observed,Group1_Core_Demand,2022-08-07,2022,8
+2022-08-14,Body acne: (India),53,Body acne,53.0,False,observed,Group1_Core_Demand,2022-08-14,2022,8
+2022-08-21,Body acne: (India),51,Body acne,51.0,False,observed,Group1_Core_Demand,2022-08-21,2022,8
+2022-08-28,Body acne: (India),49,Body acne,49.0,False,observed,Group1_Core_Demand,2022-08-28,2022,8
+2022-09-04,Body acne: (India),50,Body acne,50.0,False,observed,Group1_Core_Demand,2022-09-04,2022,9
+2022-09-11,Body acne: (India),53,Body acne,53.0,False,observed,Group1_Core_Demand,2022-09-11,2022,9
+2022-09-18,Body acne: (India),52,Body acne,52.0,False,observed,Group1_Core_Demand,2022-09-18,2022,9
+2022-09-25,Body acne: (India),48,Body acne,48.0,False,observed,Group1_Core_Demand,2022-09-25,2022,9
+2022-10-02,Body acne: (India),47,Body acne,47.0,False,observed,Group1_Core_Demand,2022-10-02,2022,10
+2022-10-09,Body acne: (India),51,Body acne,51.0,False,observed,Group1_Core_Demand,2022-10-09,2022,10
+2022-10-16,Body acne: (India),48,Body acne,48.0,False,observed,Group1_Core_Demand,2022-10-16,2022,10
+2022-10-23,Body acne: (India),48,Body acne,48.0,False,observed,Group1_Core_Demand,2022-10-23,2022,10
+2022-10-30,Body acne: (India),49,Body acne,49.0,False,observed,Group1_Core_Demand,2022-10-30,2022,10
+2022-11-06,Body acne: (India),51,Body acne,51.0,False,observed,Group1_Core_Demand,2022-11-06,2022,11
+2022-11-13,Body acne: (India),58,Body acne,58.0,False,observed,Group1_Core_Demand,2022-11-13,2022,11
+2022-11-20,Body acne: (India),48,Body acne,48.0,False,observed,Group1_Core_Demand,2022-11-20,2022,11
+2022-11-27,Body acne: (India),55,Body acne,55.0,False,observed,Group1_Core_Demand,2022-11-27,2022,11
+2022-12-04,Body acne: (India),48,Body acne,48.0,False,observed,Group1_Core_Demand,2022-12-04,2022,12
+2022-12-11,Body acne: (India),47,Body acne,47.0,False,observed,Group1_Core_Demand,2022-12-11,2022,12
+2022-12-18,Body acne: (India),49,Body acne,49.0,False,observed,Group1_Core_Demand,2022-12-18,2022,12
+2022-12-25,Body acne: (India),44,Body acne,44.0,False,observed,Group1_Core_Demand,2022-12-25,2022,12
+2023-01-01,Body acne: (India),51,Body acne,51.0,False,observed,Group1_Core_Demand,2023-01-01,2023,1
+2023-01-08,Body acne: (India),55,Body acne,55.0,False,observed,Group1_Core_Demand,2023-01-08,2023,1
+2023-01-15,Body acne: (India),57,Body acne,57.0,False,observed,Group1_Core_Demand,2023-01-15,2023,1
+2023-01-22,Body acne: (India),50,Body acne,50.0,False,observed,Group1_Core_Demand,2023-01-22,2023,1
+2023-01-29,Body acne: (India),59,Body acne,59.0,False,observed,Group1_Core_Demand,2023-01-29,2023,1
+2023-02-05,Body acne: (India),61,Body acne,61.0,False,observed,Group1_Core_Demand,2023-02-05,2023,2
+2023-02-12,Body acne: (India),59,Body acne,59.0,False,observed,Group1_Core_Demand,2023-02-12,2023,2
+2023-02-19,Body acne: (India),72,Body acne,72.0,False,observed,Group1_Core_Demand,2023-02-19,2023,2
+2023-02-26,Body acne: (India),59,Body acne,59.0,False,observed,Group1_Core_Demand,2023-02-26,2023,2
+2023-03-05,Body acne: (India),66,Body acne,66.0,False,observed,Group1_Core_Demand,2023-03-05,2023,3
+2023-03-12,Body acne: (India),68,Body acne,68.0,False,observed,Group1_Core_Demand,2023-03-12,2023,3
+2023-03-19,Body acne: (India),60,Body acne,60.0,False,observed,Group1_Core_Demand,2023-03-19,2023,3
+2023-03-26,Body acne: (India),67,Body acne,67.0,False,observed,Group1_Core_Demand,2023-03-26,2023,3
+2023-04-02,Body acne: (India),71,Body acne,71.0,False,observed,Group1_Core_Demand,2023-04-02,2023,4
+2023-04-09,Body acne: (India),82,Body acne,82.0,False,observed,Group1_Core_Demand,2023-04-09,2023,4
+2023-04-16,Body acne: (India),70,Body acne,70.0,False,observed,Group1_Core_Demand,2023-04-16,2023,4
+2023-04-23,Body acne: (India),56,Body acne,56.0,False,observed,Group1_Core_Demand,2023-04-23,2023,4
+2023-04-30,Body acne: (India),60,Body acne,60.0,False,observed,Group1_Core_Demand,2023-04-30,2023,4
+2023-05-07,Body acne: (India),57,Body acne,57.0,False,observed,Group1_Core_Demand,2023-05-07,2023,5
+2023-05-14,Body acne: (India),57,Body acne,57.0,False,observed,Group1_Core_Demand,2023-05-14,2023,5
+2023-05-21,Body acne: (India),51,Body acne,51.0,False,observed,Group1_Core_Demand,2023-05-21,2023,5
+2023-05-28,Body acne: (India),60,Body acne,60.0,False,observed,Group1_Core_Demand,2023-05-28,2023,5
+2023-06-04,Body acne: (India),58,Body acne,58.0,False,observed,Group1_Core_Demand,2023-06-04,2023,6
+2023-06-11,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2023-06-11,2023,6
+2023-06-18,Body acne: (India),62,Body acne,62.0,False,observed,Group1_Core_Demand,2023-06-18,2023,6
+2023-06-25,Body acne: (India),60,Body acne,60.0,False,observed,Group1_Core_Demand,2023-06-25,2023,6
+2023-07-02,Body acne: (India),71,Body acne,71.0,False,observed,Group1_Core_Demand,2023-07-02,2023,7
+2023-07-09,Body acne: (India),68,Body acne,68.0,False,observed,Group1_Core_Demand,2023-07-09,2023,7
+2023-07-16,Body acne: (India),66,Body acne,66.0,False,observed,Group1_Core_Demand,2023-07-16,2023,7
+2023-07-23,Body acne: (India),61,Body acne,61.0,False,observed,Group1_Core_Demand,2023-07-23,2023,7
+2023-07-30,Body acne: (India),73,Body acne,73.0,False,observed,Group1_Core_Demand,2023-07-30,2023,7
+2023-08-06,Body acne: (India),72,Body acne,72.0,False,observed,Group1_Core_Demand,2023-08-06,2023,8
+2023-08-13,Body acne: (India),77,Body acne,77.0,False,observed,Group1_Core_Demand,2023-08-13,2023,8
+2023-08-20,Body acne: (India),74,Body acne,74.0,False,observed,Group1_Core_Demand,2023-08-20,2023,8
+2023-08-27,Body acne: (India),68,Body acne,68.0,False,observed,Group1_Core_Demand,2023-08-27,2023,8
+2023-09-03,Body acne: (India),72,Body acne,72.0,False,observed,Group1_Core_Demand,2023-09-03,2023,9
+2023-09-10,Body acne: (India),66,Body acne,66.0,False,observed,Group1_Core_Demand,2023-09-10,2023,9
+2023-09-17,Body acne: (India),70,Body acne,70.0,False,observed,Group1_Core_Demand,2023-09-17,2023,9
+2023-09-24,Body acne: (India),64,Body acne,64.0,False,observed,Group1_Core_Demand,2023-09-24,2023,9
+2023-10-01,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2023-10-01,2023,10
+2023-10-08,Body acne: (India),56,Body acne,56.0,False,observed,Group1_Core_Demand,2023-10-08,2023,10
+2023-10-15,Body acne: (India),57,Body acne,57.0,False,observed,Group1_Core_Demand,2023-10-15,2023,10
+2023-10-22,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2023-10-22,2023,10
+2023-10-29,Body acne: (India),61,Body acne,61.0,False,observed,Group1_Core_Demand,2023-10-29,2023,10
+2023-11-05,Body acne: (India),64,Body acne,64.0,False,observed,Group1_Core_Demand,2023-11-05,2023,11
+2023-11-12,Body acne: (India),64,Body acne,64.0,False,observed,Group1_Core_Demand,2023-11-12,2023,11
+2023-11-19,Body acne: (India),61,Body acne,61.0,False,observed,Group1_Core_Demand,2023-11-19,2023,11
+2023-11-26,Body acne: (India),64,Body acne,64.0,False,observed,Group1_Core_Demand,2023-11-26,2023,11
+2023-12-03,Body acne: (India),55,Body acne,55.0,False,observed,Group1_Core_Demand,2023-12-03,2023,12
+2023-12-10,Body acne: (India),70,Body acne,70.0,False,observed,Group1_Core_Demand,2023-12-10,2023,12
+2023-12-17,Body acne: (India),55,Body acne,55.0,False,observed,Group1_Core_Demand,2023-12-17,2023,12
+2023-12-24,Body acne: (India),61,Body acne,61.0,False,observed,Group1_Core_Demand,2023-12-24,2023,12
+2023-12-31,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2023-12-31,2023,12
+2024-01-07,Body acne: (India),62,Body acne,62.0,False,observed,Group1_Core_Demand,2024-01-07,2024,1
+2024-01-14,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2024-01-14,2024,1
+2024-01-21,Body acne: (India),57,Body acne,57.0,False,observed,Group1_Core_Demand,2024-01-21,2024,1
+2024-01-28,Body acne: (India),59,Body acne,59.0,False,observed,Group1_Core_Demand,2024-01-28,2024,1
+2024-02-04,Body acne: (India),48,Body acne,48.0,False,observed,Group1_Core_Demand,2024-02-04,2024,2
+2024-02-11,Body acne: (India),52,Body acne,52.0,False,observed,Group1_Core_Demand,2024-02-11,2024,2
+2024-02-18,Body acne: (India),57,Body acne,57.0,False,observed,Group1_Core_Demand,2024-02-18,2024,2
+2024-02-25,Body acne: (India),52,Body acne,52.0,False,observed,Group1_Core_Demand,2024-02-25,2024,2
+2024-03-03,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2024-03-03,2024,3
+2024-03-10,Body acne: (India),62,Body acne,62.0,False,observed,Group1_Core_Demand,2024-03-10,2024,3
+2024-03-17,Body acne: (India),58,Body acne,58.0,False,observed,Group1_Core_Demand,2024-03-17,2024,3
+2024-03-24,Body acne: (India),56,Body acne,56.0,False,observed,Group1_Core_Demand,2024-03-24,2024,3
+2024-03-31,Body acne: (India),53,Body acne,53.0,False,observed,Group1_Core_Demand,2024-03-31,2024,3
+2024-04-07,Body acne: (India),55,Body acne,55.0,False,observed,Group1_Core_Demand,2024-04-07,2024,4
+2024-04-14,Body acne: (India),45,Body acne,45.0,False,observed,Group1_Core_Demand,2024-04-14,2024,4
+2024-04-21,Body acne: (India),51,Body acne,51.0,False,observed,Group1_Core_Demand,2024-04-21,2024,4
+2024-04-28,Body acne: (India),53,Body acne,53.0,False,observed,Group1_Core_Demand,2024-04-28,2024,4
+2024-05-05,Body acne: (India),45,Body acne,45.0,False,observed,Group1_Core_Demand,2024-05-05,2024,5
+2024-05-12,Body acne: (India),53,Body acne,53.0,False,observed,Group1_Core_Demand,2024-05-12,2024,5
+2024-05-19,Body acne: (India),52,Body acne,52.0,False,observed,Group1_Core_Demand,2024-05-19,2024,5
+2024-05-26,Body acne: (India),62,Body acne,62.0,False,observed,Group1_Core_Demand,2024-05-26,2024,5
+2024-06-02,Body acne: (India),52,Body acne,52.0,False,observed,Group1_Core_Demand,2024-06-02,2024,6
+2024-06-09,Body acne: (India),52,Body acne,52.0,False,observed,Group1_Core_Demand,2024-06-09,2024,6
+2024-06-16,Body acne: (India),52,Body acne,52.0,False,observed,Group1_Core_Demand,2024-06-16,2024,6
+2024-06-23,Body acne: (India),52,Body acne,52.0,False,observed,Group1_Core_Demand,2024-06-23,2024,6
+2024-06-30,Body acne: (India),56,Body acne,56.0,False,observed,Group1_Core_Demand,2024-06-30,2024,6
+2024-07-07,Body acne: (India),62,Body acne,62.0,False,observed,Group1_Core_Demand,2024-07-07,2024,7
+2024-07-14,Body acne: (India),66,Body acne,66.0,False,observed,Group1_Core_Demand,2024-07-14,2024,7
+2024-07-21,Body acne: (India),64,Body acne,64.0,False,observed,Group1_Core_Demand,2024-07-21,2024,7
+2024-07-28,Body acne: (India),67,Body acne,67.0,False,observed,Group1_Core_Demand,2024-07-28,2024,7
+2024-08-04,Body acne: (India),55,Body acne,55.0,False,observed,Group1_Core_Demand,2024-08-04,2024,8
+2024-08-11,Body acne: (India),61,Body acne,61.0,False,observed,Group1_Core_Demand,2024-08-11,2024,8
+2024-08-18,Body acne: (India),54,Body acne,54.0,False,observed,Group1_Core_Demand,2024-08-18,2024,8
+2024-08-25,Body acne: (India),64,Body acne,64.0,False,observed,Group1_Core_Demand,2024-08-25,2024,8
+2024-09-01,Body acne: (India),70,Body acne,70.0,False,observed,Group1_Core_Demand,2024-09-01,2024,9
+2024-09-08,Body acne: (India),58,Body acne,58.0,False,observed,Group1_Core_Demand,2024-09-08,2024,9
+2024-09-15,Body acne: (India),58,Body acne,58.0,False,observed,Group1_Core_Demand,2024-09-15,2024,9
+2024-09-22,Body acne: (India),64,Body acne,64.0,False,observed,Group1_Core_Demand,2024-09-22,2024,9
+2024-09-29,Body acne: (India),62,Body acne,62.0,False,observed,Group1_Core_Demand,2024-09-29,2024,9
+2024-10-06,Body acne: (India),54,Body acne,54.0,False,observed,Group1_Core_Demand,2024-10-06,2024,10
+2024-10-13,Body acne: (India),51,Body acne,51.0,False,observed,Group1_Core_Demand,2024-10-13,2024,10
+2024-10-20,Body acne: (India),58,Body acne,58.0,False,observed,Group1_Core_Demand,2024-10-20,2024,10
+2024-10-27,Body acne: (India),60,Body acne,60.0,False,observed,Group1_Core_Demand,2024-10-27,2024,10
+2024-11-03,Body acne: (India),60,Body acne,60.0,False,observed,Group1_Core_Demand,2024-11-03,2024,11
+2024-11-10,Body acne: (India),58,Body acne,58.0,False,observed,Group1_Core_Demand,2024-11-10,2024,11
+2024-11-17,Body acne: (India),57,Body acne,57.0,False,observed,Group1_Core_Demand,2024-11-17,2024,11
+2024-11-24,Body acne: (India),56,Body acne,56.0,False,observed,Group1_Core_Demand,2024-11-24,2024,11
+2024-12-01,Body acne: (India),65,Body acne,65.0,False,observed,Group1_Core_Demand,2024-12-01,2024,12
+2024-12-08,Body acne: (India),56,Body acne,56.0,False,observed,Group1_Core_Demand,2024-12-08,2024,12
+2024-12-15,Body acne: (India),58,Body acne,58.0,False,observed,Group1_Core_Demand,2024-12-15,2024,12
+2024-12-22,Body acne: (India),53,Body acne,53.0,False,observed,Group1_Core_Demand,2024-12-22,2024,12
+2024-12-29,Body acne: (India),56,Body acne,56.0,False,observed,Group1_Core_Demand,2024-12-29,2024,12
+2025-01-05,Body acne: (India),60,Body acne,60.0,False,observed,Group1_Core_Demand,2025-01-05,2025,1
+2025-01-12,Body acne: (India),56,Body acne,56.0,False,observed,Group1_Core_Demand,2025-01-12,2025,1
+2025-01-19,Body acne: (India),64,Body acne,64.0,False,observed,Group1_Core_Demand,2025-01-19,2025,1
+2025-01-26,Body acne: (India),66,Body acne,66.0,False,observed,Group1_Core_Demand,2025-01-26,2025,1
+2025-02-02,Body acne: (India),68,Body acne,68.0,False,observed,Group1_Core_Demand,2025-02-02,2025,2
+2025-02-09,Body acne: (India),60,Body acne,60.0,False,observed,Group1_Core_Demand,2025-02-09,2025,2
+2025-02-16,Body acne: (India),65,Body acne,65.0,False,observed,Group1_Core_Demand,2025-02-16,2025,2
+2025-02-23,Body acne: (India),71,Body acne,71.0,False,observed,Group1_Core_Demand,2025-02-23,2025,2
+2025-03-02,Body acne: (India),69,Body acne,69.0,False,observed,Group1_Core_Demand,2025-03-02,2025,3
+2025-03-09,Body acne: (India),69,Body acne,69.0,False,observed,Group1_Core_Demand,2025-03-09,2025,3
+2025-03-16,Body acne: (India),72,Body acne,72.0,False,observed,Group1_Core_Demand,2025-03-16,2025,3
+2025-03-23,Body acne: (India),59,Body acne,59.0,False,observed,Group1_Core_Demand,2025-03-23,2025,3
+2025-03-30,Body acne: (India),67,Body acne,67.0,False,observed,Group1_Core_Demand,2025-03-30,2025,3
+2025-04-06,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2025-04-06,2025,4
+2025-04-13,Body acne: (India),70,Body acne,70.0,False,observed,Group1_Core_Demand,2025-04-13,2025,4
+2025-04-20,Body acne: (India),58,Body acne,58.0,False,observed,Group1_Core_Demand,2025-04-20,2025,4
+2025-04-27,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2025-04-27,2025,4
+2025-05-04,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2025-05-04,2025,5
+2025-05-11,Body acne: (India),67,Body acne,67.0,False,observed,Group1_Core_Demand,2025-05-11,2025,5
+2025-05-18,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2025-05-18,2025,5
+2025-05-25,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2025-05-25,2025,5
+2025-06-01,Body acne: (India),69,Body acne,69.0,False,observed,Group1_Core_Demand,2025-06-01,2025,6
+2025-06-08,Body acne: (India),65,Body acne,65.0,False,observed,Group1_Core_Demand,2025-06-08,2025,6
+2025-06-15,Body acne: (India),76,Body acne,76.0,False,observed,Group1_Core_Demand,2025-06-15,2025,6
+2025-06-22,Body acne: (India),69,Body acne,69.0,False,observed,Group1_Core_Demand,2025-06-22,2025,6
+2025-06-29,Body acne: (India),62,Body acne,62.0,False,observed,Group1_Core_Demand,2025-06-29,2025,6
+2025-07-06,Body acne: (India),63,Body acne,63.0,False,observed,Group1_Core_Demand,2025-07-06,2025,7
+2025-07-13,Body acne: (India),71,Body acne,71.0,False,observed,Group1_Core_Demand,2025-07-13,2025,7
+2025-07-20,Body acne: (India),61,Body acne,61.0,False,observed,Group1_Core_Demand,2025-07-20,2025,7
+2025-07-27,Body acne: (India),64,Body acne,64.0,False,observed,Group1_Core_Demand,2025-07-27,2025,7
+2025-08-03,Body acne: (India),76,Body acne,76.0,False,observed,Group1_Core_Demand,2025-08-03,2025,8
+2025-08-10,Body acne: (India),74,Body acne,74.0,False,observed,Group1_Core_Demand,2025-08-10,2025,8
+2025-08-17,Body acne: (India),76,Body acne,76.0,False,observed,Group1_Core_Demand,2025-08-17,2025,8
+2025-08-24,Body acne: (India),66,Body acne,66.0,False,observed,Group1_Core_Demand,2025-08-24,2025,8
+2025-08-31,Body acne: (India),66,Body acne,66.0,False,observed,Group1_Core_Demand,2025-08-31,2025,8
+2025-09-07,Body acne: (India),67,Body acne,67.0,False,observed,Group1_Core_Demand,2025-09-07,2025,9
+2025-09-14,Body acne: (India),58,Body acne,58.0,False,observed,Group1_Core_Demand,2025-09-14,2025,9
+2025-09-21,Body acne: (India),55,Body acne,55.0,False,observed,Group1_Core_Demand,2025-09-21,2025,9
+2025-09-28,Body acne: (India),58,Body acne,58.0,False,observed,Group1_Core_Demand,2025-09-28,2025,9
+2025-10-05,Body acne: (India),60,Body acne,60.0,False,observed,Group1_Core_Demand,2025-10-05,2025,10
+2025-10-12,Body acne: (India),65,Body acne,65.0,False,observed,Group1_Core_Demand,2025-10-12,2025,10
+2025-10-19,Body acne: (India),51,Body acne,51.0,False,observed,Group1_Core_Demand,2025-10-19,2025,10
+2025-10-26,Body acne: (India),69,Body acne,69.0,False,observed,Group1_Core_Demand,2025-10-26,2025,10
+2025-11-02,Body acne: (India),91,Body acne,91.0,False,observed,Group1_Core_Demand,2025-11-02,2025,11
+2025-11-09,Body acne: (India),80,Body acne,80.0,False,observed,Group1_Core_Demand,2025-11-09,2025,11
+2025-11-16,Body acne: (India),76,Body acne,76.0,False,observed,Group1_Core_Demand,2025-11-16,2025,11
+2025-11-23,Body acne: (India),93,Body acne,93.0,False,observed,Group1_Core_Demand,2025-11-23,2025,11
+2025-11-30,Body acne: (India),91,Body acne,91.0,False,observed,Group1_Core_Demand,2025-11-30,2025,11
+2025-12-07,Body acne: (India),82,Body acne,82.0,False,observed,Group1_Core_Demand,2025-12-07,2025,12
+2025-12-14,Body acne: (India),76,Body acne,76.0,False,observed,Group1_Core_Demand,2025-12-14,2025,12
+2025-12-21,Body acne: (India),77,Body acne,77.0,False,observed,Group1_Core_Demand,2025-12-21,2025,12
+2025-12-28,Body acne: (India),80,Body acne,80.0,False,observed,Group1_Core_Demand,2025-12-28,2025,12
+2026-01-04,Body acne: (India),69,Body acne,69.0,False,observed,Group1_Core_Demand,2026-01-04,2026,1
+2026-01-11,Body acne: (India),70,Body acne,70.0,False,observed,Group1_Core_Demand,2026-01-11,2026,1
+2026-01-18,Body acne: (India),80,Body acne,80.0,False,observed,Group1_Core_Demand,2026-01-18,2026,1
+2026-01-25,Body acne: (India),73,Body acne,73.0,False,observed,Group1_Core_Demand,2026-01-25,2026,1
+2026-02-01,Body acne: (India),75,Body acne,75.0,False,observed,Group1_Core_Demand,2026-02-01,2026,2
+2026-02-08,Body acne: (India),79,Body acne,79.0,False,observed,Group1_Core_Demand,2026-02-08,2026,2
+2026-02-15,Body acne: (India),76,Body acne,76.0,False,observed,Group1_Core_Demand,2026-02-15,2026,2
+2026-02-22,Body acne: (India),85,Body acne,85.0,False,observed,Group1_Core_Demand,2026-02-22,2026,2
+2026-03-01,Body acne: (India),88,Body acne,88.0,False,observed,Group1_Core_Demand,2026-03-01,2026,3
+2026-03-08,Body acne: (India),100,Body acne,100.0,False,observed,Group1_Core_Demand,2026-03-08,2026,3
+2026-03-15,Body acne: (India),87,Body acne,87.0,False,observed,Group1_Core_Demand,2026-03-15,2026,3
+2026-03-22,Body acne: (India),92,Body acne,92.0,False,observed,Group1_Core_Demand,2026-03-22,2026,3
+2026-03-29,Body acne: (India),95,Body acne,95.0,False,observed,Group1_Core_Demand,2026-03-29,2026,3
+2026-04-05,Body acne: (India),87,Body acne,87.0,False,observed,Group1_Core_Demand,2026-04-05,2026,4
+2026-04-12,Body acne: (India),88,Body acne,88.0,False,observed,Group1_Core_Demand,2026-04-12,2026,4
+2026-04-19,Body acne: (India),81,Body acne,81.0,False,observed,Group1_Core_Demand,2026-04-19,2026,4
+2026-04-26,Body acne: (India),85,Body acne,85.0,False,observed,Group1_Core_Demand,2026-04-26,2026,4
+2026-05-03,Body acne: (India),80,Body acne,80.0,False,observed,Group1_Core_Demand,2026-05-03,2026,5
+2026-05-10,Body acne: (India),78,Body acne,78.0,False,observed,Group1_Core_Demand,2026-05-10,2026,5
+2026-05-17,Body acne: (India),80,Body acne,80.0,False,observed,Group1_Core_Demand,2026-05-17,2026,5
+2026-05-24,Body acne: (India),86,Body acne,86.0,False,observed,Group1_Core_Demand,2026-05-24,2026,5
+2026-05-31,Body acne: (India),91,Body acne,91.0,False,observed,Group1_Core_Demand,2026-05-31,2026,5
+2026-06-07,Body acne: (India),77,Body acne,77.0,False,observed,Group1_Core_Demand,2026-06-07,2026,6
+2026-06-14,Body acne: (India),77,Body acne,77.0,False,observed,Group1_Core_Demand,2026-06-14,2026,6
+2026-06-21,Body acne: (India),68,Body acne,68.0,False,observed,Group1_Core_Demand,2026-06-21,2026,6
+2026-06-28,Body acne: (India),77,Body acne,77.0,False,observed,Group1_Core_Demand,2026-06-28,2026,6
+2026-07-05,Body acne: (India),81,Body acne,81.0,False,observed,Group1_Core_Demand,2026-07-05,2026,7
+2026-07-12,Body acne: (India),82,Body acne,82.0,False,observed,Group1_Core_Demand,2026-07-12,2026,7
+2026-07-19,Body acne: (India),65,Body acne,65.0,False,observed,Group1_Core_Demand,2026-07-19,2026,7
+2026-07-26,Body acne: (India),78,Body acne,78.0,False,observed,Group1_Core_Demand,2026-07-26,2026,7
+2026-08-02,Body acne: (India),78,Body acne,78.0,False,observed,Group1_Core_Demand,2026-08-02,2026,8
+2026-08-09,Body acne: (India),84,Body acne,84.0,False,observed,Group1_Core_Demand,2026-08-09,2026,8
+2026-08-16,Body acne: (India),84,Body acne,84.0,False,observed,Group1_Core_Demand,2026-08-16,2026,8
+2026-08-23,Body acne: (India),80,Body acne,80.0,False,observed,Group1_Core_Demand,2026-08-23,2026,8
+2026-08-30,Body acne: (India),98,Body acne,98.0,False,observed,Group1_Core_Demand,2026-08-30,2026,8
+2026-09-06,Body acne: (India),98,Body acne,98.0,False,observed,Group1_Core_Demand,2026-09-06,2026,9
+2026-09-13,Body acne: (India),95,Body acne,95.0,False,observed,Group1_Core_Demand,2026-09-13,2026,9
+2026-09-20,Body acne: (India),81,Body acne,81.0,False,observed,Group1_Core_Demand,2026-09-20,2026,9
+2026-09-27,Body acne: (India),83,Body acne,83.0,False,observed,Group1_Core_Demand,2026-09-27,2026,9
+2026-10-04,Body acne: (India),80,Body acne,80.0,False,observed,Group1_Core_Demand,2026-10-04,2026,10
+2026-10-11,Body acne: (India),69,Body acne,69.0,False,observed,Group1_Core_Demand,2026-10-11,2026,10
+2026-10-18,Body acne: (India),77,Body acne,77.0,False,observed,Group1_Core_Demand,2026-10-18,2026,10
+2026-10-25,Body acne: (India),66,Body acne,66.0,False,observed,Group1_Core_Demand,2026-10-25,2026,10
+2026-11-01,Body acne: (India),78,Body acne,78.0,False,observed,Group1_Core_Demand,2026-11-01,2026,11
+2026-11-08,Body acne: (India),74,Body acne,74.0,False,observed,Group1_Core_Demand,2026-11-08,2026,11
+2026-11-15,Body acne: (India),74,Body acne,74.0,False,observed,Group1_Core_Demand,2026-11-15,2026,11
+2026-11-22,Body acne: (India),73,Body acne,73.0,False,observed,Group1_Core_Demand,2026-11-22,2026,11
+2026-11-29,Body acne: (India),79,Body acne,79.0,False,observed,Group1_Core_Demand,2026-11-29,2026,11
+2021-12-05,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2021-12-05,2021,12
+2021-12-12,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2021-12-12,2021,12
+2021-12-19,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2021-12-19,2021,12
+2021-12-26,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2021-12-26,2021,12
+2022-01-02,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-01-02,2022,1
+2022-01-09,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-01-09,2022,1
+2022-01-16,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-01-16,2022,1
+2022-01-23,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-01-23,2022,1
+2022-01-30,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-01-30,2022,1
+2022-02-06,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-02-06,2022,2
+2022-02-13,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-02-13,2022,2
+2022-02-20,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-02-20,2022,2
+2022-02-27,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-02-27,2022,2
+2022-03-06,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-03-06,2022,3
+2022-03-13,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-03-13,2022,3
+2022-03-20,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-03-20,2022,3
+2022-03-27,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-03-27,2022,3
+2022-04-03,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-04-03,2022,4
+2022-04-10,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-04-10,2022,4
+2022-04-17,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-04-17,2022,4
+2022-04-24,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-04-24,2022,4
+2022-05-01,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-05-01,2022,5
+2022-05-08,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-05-08,2022,5
+2022-05-15,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-05-15,2022,5
+2022-05-22,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-05-22,2022,5
+2022-05-29,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-05-29,2022,5
+2022-06-05,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-06-05,2022,6
+2022-06-12,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-06-12,2022,6
+2022-06-19,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-06-19,2022,6
+2022-06-26,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-06-26,2022,6
+2022-07-03,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-07-03,2022,7
+2022-07-10,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-07-10,2022,7
+2022-07-17,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-07-17,2022,7
+2022-07-24,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-07-24,2022,7
+2022-07-31,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-07-31,2022,7
+2022-08-07,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-08-07,2022,8
+2022-08-14,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-08-14,2022,8
+2022-08-21,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-08-21,2022,8
+2022-08-28,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-08-28,2022,8
+2022-09-04,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-09-04,2022,9
+2022-09-11,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-09-11,2022,9
+2022-09-18,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-09-18,2022,9
+2022-09-25,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-09-25,2022,9
+2022-10-02,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-10-02,2022,10
+2022-10-09,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-10-09,2022,10
+2022-10-16,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-10-16,2022,10
+2022-10-23,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-10-23,2022,10
+2022-10-30,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-10-30,2022,10
+2022-11-06,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-11-06,2022,11
+2022-11-13,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-11-13,2022,11
+2022-11-20,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-11-20,2022,11
+2022-11-27,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-11-27,2022,11
+2022-12-04,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-12-04,2022,12
+2022-12-11,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-12-11,2022,12
+2022-12-18,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-12-18,2022,12
+2022-12-25,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2022-12-25,2022,12
+2023-01-01,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-01-01,2023,1
+2023-01-08,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-01-08,2023,1
+2023-01-15,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-01-15,2023,1
+2023-01-22,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-01-22,2023,1
+2023-01-29,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-01-29,2023,1
+2023-02-05,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-02-05,2023,2
+2023-02-12,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-02-12,2023,2
+2023-02-19,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-02-19,2023,2
+2023-02-26,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-02-26,2023,2
+2023-03-05,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-03-05,2023,3
+2023-03-12,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-03-12,2023,3
+2023-03-19,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-03-19,2023,3
+2023-03-26,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-03-26,2023,3
+2023-04-02,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-04-02,2023,4
+2023-04-09,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-04-09,2023,4
+2023-04-16,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-04-16,2023,4
+2023-04-23,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-04-23,2023,4
+2023-04-30,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-04-30,2023,4
+2023-05-07,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-05-07,2023,5
+2023-05-14,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-05-14,2023,5
+2023-05-21,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-05-21,2023,5
+2023-05-28,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-05-28,2023,5
+2023-06-04,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-06-04,2023,6
+2023-06-11,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-06-11,2023,6
+2023-06-18,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-06-18,2023,6
+2023-06-25,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-06-25,2023,6
+2023-07-02,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-07-02,2023,7
+2023-07-09,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-07-09,2023,7
+2023-07-16,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-07-16,2023,7
+2023-07-23,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-07-23,2023,7
+2023-07-30,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-07-30,2023,7
+2023-08-06,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-08-06,2023,8
+2023-08-13,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-08-13,2023,8
+2023-08-20,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-08-20,2023,8
+2023-08-27,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-08-27,2023,8
+2023-09-03,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-09-03,2023,9
+2023-09-10,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-09-10,2023,9
+2023-09-17,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-09-17,2023,9
+2023-09-24,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-09-24,2023,9
+2023-10-01,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-10-01,2023,10
+2023-10-08,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-10-08,2023,10
+2023-10-15,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-10-15,2023,10
+2023-10-22,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-10-22,2023,10
+2023-10-29,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-10-29,2023,10
+2023-11-05,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-11-05,2023,11
+2023-11-12,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-11-12,2023,11
+2023-11-19,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-11-19,2023,11
+2023-11-26,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-11-26,2023,11
+2023-12-03,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-12-03,2023,12
+2023-12-10,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-12-10,2023,12
+2023-12-17,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-12-17,2023,12
+2023-12-24,Back acne.: (India),4,Back acne,4.0,False,observed,Group1_Core_Demand,2023-12-24,2023,12
+2023-12-31,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2023-12-31,2023,12
+2024-01-07,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-01-07,2024,1
+2024-01-14,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-01-14,2024,1
+2024-01-21,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-01-21,2024,1
+2024-01-28,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-01-28,2024,1
+2024-02-04,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-02-04,2024,2
+2024-02-11,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-02-11,2024,2
+2024-02-18,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-02-18,2024,2
+2024-02-25,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-02-25,2024,2
+2024-03-03,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-03-03,2024,3
+2024-03-10,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-03-10,2024,3
+2024-03-17,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-03-17,2024,3
+2024-03-24,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-03-24,2024,3
+2024-03-31,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-03-31,2024,3
+2024-04-07,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-04-07,2024,4
+2024-04-14,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-04-14,2024,4
+2024-04-21,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-04-21,2024,4
+2024-04-28,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-04-28,2024,4
+2024-05-05,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-05-05,2024,5
+2024-05-12,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-05-12,2024,5
+2024-05-19,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-05-19,2024,5
+2024-05-26,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-05-26,2024,5
+2024-06-02,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-06-02,2024,6
+2024-06-09,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-06-09,2024,6
+2024-06-16,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-06-16,2024,6
+2024-06-23,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-06-23,2024,6
+2024-06-30,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-06-30,2024,6
+2024-07-07,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-07-07,2024,7
+2024-07-14,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-07-14,2024,7
+2024-07-21,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-07-21,2024,7
+2024-07-28,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-07-28,2024,7
+2024-08-04,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-08-04,2024,8
+2024-08-11,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-08-11,2024,8
+2024-08-18,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-08-18,2024,8
+2024-08-25,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-08-25,2024,8
+2024-09-01,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-09-01,2024,9
+2024-09-08,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-09-08,2024,9
+2024-09-15,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-09-15,2024,9
+2024-09-22,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-09-22,2024,9
+2024-09-29,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-09-29,2024,9
+2024-10-06,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-10-06,2024,10
+2024-10-13,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-10-13,2024,10
+2024-10-20,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-10-20,2024,10
+2024-10-27,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-10-27,2024,10
+2024-11-03,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-11-03,2024,11
+2024-11-10,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-11-10,2024,11
+2024-11-17,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-11-17,2024,11
+2024-11-24,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-11-24,2024,11
+2024-12-01,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-12-01,2024,12
+2024-12-08,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-12-08,2024,12
+2024-12-15,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-12-15,2024,12
+2024-12-22,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-12-22,2024,12
+2024-12-29,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2024-12-29,2024,12
+2025-01-05,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-01-05,2025,1
+2025-01-12,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-01-12,2025,1
+2025-01-19,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-01-19,2025,1
+2025-01-26,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-01-26,2025,1
+2025-02-02,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-02-02,2025,2
+2025-02-09,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-02-09,2025,2
+2025-02-16,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-02-16,2025,2
+2025-02-23,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-02-23,2025,2
+2025-03-02,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-03-02,2025,3
+2025-03-09,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-03-09,2025,3
+2025-03-16,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-03-16,2025,3
+2025-03-23,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-03-23,2025,3
+2025-03-30,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-03-30,2025,3
+2025-04-06,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-04-06,2025,4
+2025-04-13,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-04-13,2025,4
+2025-04-20,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-04-20,2025,4
+2025-04-27,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-04-27,2025,4
+2025-05-04,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-05-04,2025,5
+2025-05-11,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-05-11,2025,5
+2025-05-18,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-05-18,2025,5
+2025-05-25,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-05-25,2025,5
+2025-06-01,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-06-01,2025,6
+2025-06-08,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-06-08,2025,6
+2025-06-15,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-06-15,2025,6
+2025-06-22,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-06-22,2025,6
+2025-06-29,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-06-29,2025,6
+2025-07-06,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-07-06,2025,7
+2025-07-13,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-07-13,2025,7
+2025-07-20,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-07-20,2025,7
+2025-07-27,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-07-27,2025,7
+2025-08-03,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-08-03,2025,8
+2025-08-10,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-08-10,2025,8
+2025-08-17,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-08-17,2025,8
+2025-08-24,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-08-24,2025,8
+2025-08-31,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-08-31,2025,8
+2025-09-07,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-09-07,2025,9
+2025-09-14,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-09-14,2025,9
+2025-09-21,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-09-21,2025,9
+2025-09-28,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-09-28,2025,9
+2025-10-05,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-10-05,2025,10
+2025-10-12,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-10-12,2025,10
+2025-10-19,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-10-19,2025,10
+2025-10-26,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-10-26,2025,10
+2025-11-02,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-11-02,2025,11
+2025-11-09,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-11-09,2025,11
+2025-11-16,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-11-16,2025,11
+2025-11-23,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-11-23,2025,11
+2025-11-30,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-11-30,2025,11
+2025-12-07,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-12-07,2025,12
+2025-12-14,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-12-14,2025,12
+2025-12-21,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-12-21,2025,12
+2025-12-28,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2025-12-28,2025,12
+2026-01-04,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-01-04,2026,1
+2026-01-11,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-01-11,2026,1
+2026-01-18,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-01-18,2026,1
+2026-01-25,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-01-25,2026,1
+2026-02-01,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-02-01,2026,2
+2026-02-08,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-02-08,2026,2
+2026-02-15,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-02-15,2026,2
+2026-02-22,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-02-22,2026,2
+2026-03-01,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-03-01,2026,3
+2026-03-08,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-03-08,2026,3
+2026-03-15,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-03-15,2026,3
+2026-03-22,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-03-22,2026,3
+2026-03-29,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-03-29,2026,3
+2026-04-05,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-04-05,2026,4
+2026-04-12,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-04-12,2026,4
+2026-04-19,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-04-19,2026,4
+2026-04-26,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-04-26,2026,4
+2026-05-03,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-05-03,2026,5
+2026-05-10,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-05-10,2026,5
+2026-05-17,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-05-17,2026,5
+2026-05-24,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-05-24,2026,5
+2026-05-31,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-05-31,2026,5
+2026-06-07,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-06-07,2026,6
+2026-06-14,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-06-14,2026,6
+2026-06-21,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-06-21,2026,6
+2026-06-28,Back acne.: (India),5,Back acne,5.0,False,observed,Group1_Core_Demand,2026-06-28,2026,6
+2026-07-05,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-07-05,2026,7
+2026-07-12,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-07-12,2026,7
+2026-07-19,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-07-19,2026,7
+2026-07-26,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-07-26,2026,7
+2026-08-02,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-08-02,2026,8
+2026-08-09,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-08-09,2026,8
+2026-08-16,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-08-16,2026,8
+2026-08-23,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-08-23,2026,8
+2026-08-30,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-08-30,2026,8
+2026-09-06,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-09-06,2026,9
+2026-09-13,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-09-13,2026,9
+2026-09-20,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-09-20,2026,9
+2026-09-27,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-09-27,2026,9
+2026-10-04,Back acne.: (India),5,Back acne,5.0,False,observed,Group1_Core_Demand,2026-10-04,2026,10
+2026-10-11,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-10-11,2026,10
+2026-10-18,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-10-18,2026,10
+2026-10-25,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-10-25,2026,10
+2026-11-01,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-11-01,2026,11
+2026-11-08,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-11-08,2026,11
+2026-11-15,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-11-15,2026,11
+2026-11-22,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-11-22,2026,11
+2026-11-29,Back acne.: (India),0,Back acne,0.0,False,zero_interest,Group1_Core_Demand,2026-11-29,2026,11
+2021-12-05,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2021-12-05,2021,12
+2021-12-12,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2021-12-12,2021,12
+2021-12-19,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2021-12-19,2021,12
+2021-12-26,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2021-12-26,2021,12
+2022-01-02,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-01-02,2022,1
+2022-01-09,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-01-09,2022,1
+2022-01-16,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-01-16,2022,1
+2022-01-23,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-01-23,2022,1
+2022-01-30,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-01-30,2022,1
+2022-02-06,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-02-06,2022,2
+2022-02-13,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-02-13,2022,2
+2022-02-20,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-02-20,2022,2
+2022-02-27,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-02-27,2022,2
+2022-03-06,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-03-06,2022,3
+2022-03-13,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-03-13,2022,3
+2022-03-20,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-03-20,2022,3
+2022-03-27,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-03-27,2022,3
+2022-04-03,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-04-03,2022,4
+2022-04-10,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-04-10,2022,4
+2022-04-17,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-04-17,2022,4
+2022-04-24,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-04-24,2022,4
+2022-05-01,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-05-01,2022,5
+2022-05-08,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-05-08,2022,5
+2022-05-15,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-05-15,2022,5
+2022-05-22,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-05-22,2022,5
+2022-05-29,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-05-29,2022,5
+2022-06-05,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-06-05,2022,6
+2022-06-12,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-06-12,2022,6
+2022-06-19,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-06-19,2022,6
+2022-06-26,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-06-26,2022,6
+2022-07-03,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-07-03,2022,7
+2022-07-10,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-07-10,2022,7
+2022-07-17,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-07-17,2022,7
+2022-07-24,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-07-24,2022,7
+2022-07-31,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-07-31,2022,7
+2022-08-07,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-08-07,2022,8
+2022-08-14,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-08-14,2022,8
+2022-08-21,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-08-21,2022,8
+2022-08-28,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-08-28,2022,8
+2022-09-04,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-09-04,2022,9
+2022-09-11,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-09-11,2022,9
+2022-09-18,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-09-18,2022,9
+2022-09-25,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-09-25,2022,9
+2022-10-02,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-10-02,2022,10
+2022-10-09,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-10-09,2022,10
+2022-10-16,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-10-16,2022,10
+2022-10-23,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-10-23,2022,10
+2022-10-30,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-10-30,2022,10
+2022-11-06,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-11-06,2022,11
+2022-11-13,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-11-13,2022,11
+2022-11-20,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-11-20,2022,11
+2022-11-27,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-11-27,2022,11
+2022-12-04,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-12-04,2022,12
+2022-12-11,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-12-11,2022,12
+2022-12-18,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-12-18,2022,12
+2022-12-25,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2022-12-25,2022,12
+2023-01-01,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-01-01,2023,1
+2023-01-08,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-01-08,2023,1
+2023-01-15,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-01-15,2023,1
+2023-01-22,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-01-22,2023,1
+2023-01-29,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-01-29,2023,1
+2023-02-05,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-02-05,2023,2
+2023-02-12,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-02-12,2023,2
+2023-02-19,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-02-19,2023,2
+2023-02-26,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-02-26,2023,2
+2023-03-05,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-03-05,2023,3
+2023-03-12,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-03-12,2023,3
+2023-03-19,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-03-19,2023,3
+2023-03-26,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-03-26,2023,3
+2023-04-02,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-04-02,2023,4
+2023-04-09,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-04-09,2023,4
+2023-04-16,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-04-16,2023,4
+2023-04-23,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-04-23,2023,4
+2023-04-30,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-04-30,2023,4
+2023-05-07,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-05-07,2023,5
+2023-05-14,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-05-14,2023,5
+2023-05-21,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-05-21,2023,5
+2023-05-28,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-05-28,2023,5
+2023-06-04,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-06-04,2023,6
+2023-06-11,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-06-11,2023,6
+2023-06-18,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-06-18,2023,6
+2023-06-25,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-06-25,2023,6
+2023-07-02,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-07-02,2023,7
+2023-07-09,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-07-09,2023,7
+2023-07-16,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-07-16,2023,7
+2023-07-23,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-07-23,2023,7
+2023-07-30,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-07-30,2023,7
+2023-08-06,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-08-06,2023,8
+2023-08-13,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-08-13,2023,8
+2023-08-20,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-08-20,2023,8
+2023-08-27,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-08-27,2023,8
+2023-09-03,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-09-03,2023,9
+2023-09-10,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-09-10,2023,9
+2023-09-17,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-09-17,2023,9
+2023-09-24,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-09-24,2023,9
+2023-10-01,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-10-01,2023,10
+2023-10-08,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-10-08,2023,10
+2023-10-15,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-10-15,2023,10
+2023-10-22,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-10-22,2023,10
+2023-10-29,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-10-29,2023,10
+2023-11-05,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-11-05,2023,11
+2023-11-12,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-11-12,2023,11
+2023-11-19,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-11-19,2023,11
+2023-11-26,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-11-26,2023,11
+2023-12-03,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-12-03,2023,12
+2023-12-10,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-12-10,2023,12
+2023-12-17,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-12-17,2023,12
+2023-12-24,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-12-24,2023,12
+2023-12-31,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2023-12-31,2023,12
+2024-01-07,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-01-07,2024,1
+2024-01-14,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-01-14,2024,1
+2024-01-21,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-01-21,2024,1
+2024-01-28,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-01-28,2024,1
+2024-02-04,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-02-04,2024,2
+2024-02-11,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-02-11,2024,2
+2024-02-18,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-02-18,2024,2
+2024-02-25,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-02-25,2024,2
+2024-03-03,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-03-03,2024,3
+2024-03-10,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-03-10,2024,3
+2024-03-17,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-03-17,2024,3
+2024-03-24,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-03-24,2024,3
+2024-03-31,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-03-31,2024,3
+2024-04-07,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-04-07,2024,4
+2024-04-14,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-04-14,2024,4
+2024-04-21,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-04-21,2024,4
+2024-04-28,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-04-28,2024,4
+2024-05-05,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-05-05,2024,5
+2024-05-12,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-05-12,2024,5
+2024-05-19,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-05-19,2024,5
+2024-05-26,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-05-26,2024,5
+2024-06-02,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-06-02,2024,6
+2024-06-09,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-06-09,2024,6
+2024-06-16,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-06-16,2024,6
+2024-06-23,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-06-23,2024,6
+2024-06-30,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-06-30,2024,6
+2024-07-07,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-07-07,2024,7
+2024-07-14,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-07-14,2024,7
+2024-07-21,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-07-21,2024,7
+2024-07-28,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-07-28,2024,7
+2024-08-04,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-08-04,2024,8
+2024-08-11,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-08-11,2024,8
+2024-08-18,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-08-18,2024,8
+2024-08-25,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-08-25,2024,8
+2024-09-01,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-09-01,2024,9
+2024-09-08,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-09-08,2024,9
+2024-09-15,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-09-15,2024,9
+2024-09-22,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-09-22,2024,9
+2024-09-29,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-09-29,2024,9
+2024-10-06,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-10-06,2024,10
+2024-10-13,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-10-13,2024,10
+2024-10-20,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-10-20,2024,10
+2024-10-27,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-10-27,2024,10
+2024-11-03,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-11-03,2024,11
+2024-11-10,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-11-10,2024,11
+2024-11-17,Body acne spray.: (India),5,Body acne spray,5.0,False,observed,Group1_Core_Demand,2024-11-17,2024,11
+2024-11-24,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-11-24,2024,11
+2024-12-01,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-12-01,2024,12
+2024-12-08,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-12-08,2024,12
+2024-12-15,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-12-15,2024,12
+2024-12-22,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-12-22,2024,12
+2024-12-29,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2024-12-29,2024,12
+2025-01-05,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-01-05,2025,1
+2025-01-12,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-01-12,2025,1
+2025-01-19,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-01-19,2025,1
+2025-01-26,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-01-26,2025,1
+2025-02-02,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-02-02,2025,2
+2025-02-09,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-02-09,2025,2
+2025-02-16,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-02-16,2025,2
+2025-02-23,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-02-23,2025,2
+2025-03-02,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-03-02,2025,3
+2025-03-09,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-03-09,2025,3
+2025-03-16,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-03-16,2025,3
+2025-03-23,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-03-23,2025,3
+2025-03-30,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-03-30,2025,3
+2025-04-06,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-04-06,2025,4
+2025-04-13,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-04-13,2025,4
+2025-04-20,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-04-20,2025,4
+2025-04-27,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-04-27,2025,4
+2025-05-04,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-05-04,2025,5
+2025-05-11,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-05-11,2025,5
+2025-05-18,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-05-18,2025,5
+2025-05-25,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-05-25,2025,5
+2025-06-01,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-06-01,2025,6
+2025-06-08,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-06-08,2025,6
+2025-06-15,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-06-15,2025,6
+2025-06-22,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-06-22,2025,6
+2025-06-29,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-06-29,2025,6
+2025-07-06,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-07-06,2025,7
+2025-07-13,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-07-13,2025,7
+2025-07-20,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-07-20,2025,7
+2025-07-27,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-07-27,2025,7
+2025-08-03,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-08-03,2025,8
+2025-08-10,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-08-10,2025,8
+2025-08-17,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-08-17,2025,8
+2025-08-24,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-08-24,2025,8
+2025-08-31,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-08-31,2025,8
+2025-09-07,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-09-07,2025,9
+2025-09-14,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-09-14,2025,9
+2025-09-21,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-09-21,2025,9
+2025-09-28,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-09-28,2025,9
+2025-10-05,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-10-05,2025,10
+2025-10-12,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-10-12,2025,10
+2025-10-19,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-10-19,2025,10
+2025-10-26,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-10-26,2025,10
+2025-11-02,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-11-02,2025,11
+2025-11-09,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-11-09,2025,11
+2025-11-16,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-11-16,2025,11
+2025-11-23,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-11-23,2025,11
+2025-11-30,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-11-30,2025,11
+2025-12-07,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-12-07,2025,12
+2025-12-14,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-12-14,2025,12
+2025-12-21,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-12-21,2025,12
+2025-12-28,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2025-12-28,2025,12
+2026-01-04,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-01-04,2026,1
+2026-01-11,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-01-11,2026,1
+2026-01-18,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-01-18,2026,1
+2026-01-25,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-01-25,2026,1
+2026-02-01,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-02-01,2026,2
+2026-02-08,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-02-08,2026,2
+2026-02-15,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-02-15,2026,2
+2026-02-22,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-02-22,2026,2
+2026-03-01,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-03-01,2026,3
+2026-03-08,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-03-08,2026,3
+2026-03-15,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-03-15,2026,3
+2026-03-22,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-03-22,2026,3
+2026-03-29,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-03-29,2026,3
+2026-04-05,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-04-05,2026,4
+2026-04-12,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-04-12,2026,4
+2026-04-19,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-04-19,2026,4
+2026-04-26,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-04-26,2026,4
+2026-05-03,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-05-03,2026,5
+2026-05-10,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-05-10,2026,5
+2026-05-17,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-05-17,2026,5
+2026-05-24,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-05-24,2026,5
+2026-05-31,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-05-31,2026,5
+2026-06-07,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-06-07,2026,6
+2026-06-14,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-06-14,2026,6
+2026-06-21,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-06-21,2026,6
+2026-06-28,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-06-28,2026,6
+2026-07-05,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-07-05,2026,7
+2026-07-12,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-07-12,2026,7
+2026-07-19,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-07-19,2026,7
+2026-07-26,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-07-26,2026,7
+2026-08-02,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-08-02,2026,8
+2026-08-09,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-08-09,2026,8
+2026-08-16,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-08-16,2026,8
+2026-08-23,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-08-23,2026,8
+2026-08-30,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-08-30,2026,8
+2026-09-06,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-09-06,2026,9
+2026-09-13,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-09-13,2026,9
+2026-09-20,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-09-20,2026,9
+2026-09-27,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-09-27,2026,9
+2026-10-04,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-10-04,2026,10
+2026-10-11,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-10-11,2026,10
+2026-10-18,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-10-18,2026,10
+2026-10-25,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-10-25,2026,10
+2026-11-01,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-11-01,2026,11
+2026-11-08,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-11-08,2026,11
+2026-11-15,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-11-15,2026,11
+2026-11-22,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-11-22,2026,11
+2026-11-29,Body acne spray.: (India),0,Body acne spray,0.0,False,zero_interest,Group1_Core_Demand,2026-11-29,2026,11
+2021-12-05,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2021-12-05,2021,12
+2021-12-12,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2021-12-12,2021,12
+2021-12-19,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2021-12-19,2021,12
+2021-12-26,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2021-12-26,2021,12
+2022-01-02,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-01-02,2022,1
+2022-01-09,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-01-09,2022,1
+2022-01-16,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-01-16,2022,1
+2022-01-23,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-01-23,2022,1
+2022-01-30,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-01-30,2022,1
+2022-02-06,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-02-06,2022,2
+2022-02-13,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-02-13,2022,2
+2022-02-20,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-02-20,2022,2
+2022-02-27,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-02-27,2022,2
+2022-03-06,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-03-06,2022,3
+2022-03-13,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-03-13,2022,3
+2022-03-20,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-03-20,2022,3
+2022-03-27,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-03-27,2022,3
+2022-04-03,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-04-03,2022,4
+2022-04-10,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-04-10,2022,4
+2022-04-17,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-04-17,2022,4
+2022-04-24,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-04-24,2022,4
+2022-05-01,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-05-01,2022,5
+2022-05-08,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-05-08,2022,5
+2022-05-15,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-05-15,2022,5
+2022-05-22,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-05-22,2022,5
+2022-05-29,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-05-29,2022,5
+2022-06-05,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-06-05,2022,6
+2022-06-12,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-06-12,2022,6
+2022-06-19,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-06-19,2022,6
+2022-06-26,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-06-26,2022,6
+2022-07-03,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-07-03,2022,7
+2022-07-10,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-07-10,2022,7
+2022-07-17,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-07-17,2022,7
+2022-07-24,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-07-24,2022,7
+2022-07-31,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-07-31,2022,7
+2022-08-07,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-08-07,2022,8
+2022-08-14,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-08-14,2022,8
+2022-08-21,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-08-21,2022,8
+2022-08-28,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-08-28,2022,8
+2022-09-04,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-09-04,2022,9
+2022-09-11,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-09-11,2022,9
+2022-09-18,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-09-18,2022,9
+2022-09-25,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-09-25,2022,9
+2022-10-02,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-10-02,2022,10
+2022-10-09,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-10-09,2022,10
+2022-10-16,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-10-16,2022,10
+2022-10-23,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-10-23,2022,10
+2022-10-30,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-10-30,2022,10
+2022-11-06,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-11-06,2022,11
+2022-11-13,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-11-13,2022,11
+2022-11-20,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-11-20,2022,11
+2022-11-27,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-11-27,2022,11
+2022-12-04,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-12-04,2022,12
+2022-12-11,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-12-11,2022,12
+2022-12-18,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-12-18,2022,12
+2022-12-25,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2022-12-25,2022,12
+2023-01-01,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-01-01,2023,1
+2023-01-08,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-01-08,2023,1
+2023-01-15,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-01-15,2023,1
+2023-01-22,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-01-22,2023,1
+2023-01-29,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-01-29,2023,1
+2023-02-05,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-02-05,2023,2
+2023-02-12,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-02-12,2023,2
+2023-02-19,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-02-19,2023,2
+2023-02-26,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-02-26,2023,2
+2023-03-05,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-03-05,2023,3
+2023-03-12,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-03-12,2023,3
+2023-03-19,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-03-19,2023,3
+2023-03-26,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-03-26,2023,3
+2023-04-02,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-04-02,2023,4
+2023-04-09,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-04-09,2023,4
+2023-04-16,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-04-16,2023,4
+2023-04-23,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-04-23,2023,4
+2023-04-30,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-04-30,2023,4
+2023-05-07,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-05-07,2023,5
+2023-05-14,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-05-14,2023,5
+2023-05-21,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-05-21,2023,5
+2023-05-28,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-05-28,2023,5
+2023-06-04,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-06-04,2023,6
+2023-06-11,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-06-11,2023,6
+2023-06-18,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-06-18,2023,6
+2023-06-25,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-06-25,2023,6
+2023-07-02,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-07-02,2023,7
+2023-07-09,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-07-09,2023,7
+2023-07-16,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-07-16,2023,7
+2023-07-23,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-07-23,2023,7
+2023-07-30,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-07-30,2023,7
+2023-08-06,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-08-06,2023,8
+2023-08-13,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-08-13,2023,8
+2023-08-20,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-08-20,2023,8
+2023-08-27,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-08-27,2023,8
+2023-09-03,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-09-03,2023,9
+2023-09-10,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-09-10,2023,9
+2023-09-17,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-09-17,2023,9
+2023-09-24,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-09-24,2023,9
+2023-10-01,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-10-01,2023,10
+2023-10-08,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-10-08,2023,10
+2023-10-15,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-10-15,2023,10
+2023-10-22,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-10-22,2023,10
+2023-10-29,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-10-29,2023,10
+2023-11-05,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-11-05,2023,11
+2023-11-12,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-11-12,2023,11
+2023-11-19,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-11-19,2023,11
+2023-11-26,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-11-26,2023,11
+2023-12-03,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-12-03,2023,12
+2023-12-10,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-12-10,2023,12
+2023-12-17,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-12-17,2023,12
+2023-12-24,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-12-24,2023,12
+2023-12-31,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2023-12-31,2023,12
+2024-01-07,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-01-07,2024,1
+2024-01-14,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-01-14,2024,1
+2024-01-21,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-01-21,2024,1
+2024-01-28,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-01-28,2024,1
+2024-02-04,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-02-04,2024,2
+2024-02-11,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-02-11,2024,2
+2024-02-18,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-02-18,2024,2
+2024-02-25,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-02-25,2024,2
+2024-03-03,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-03-03,2024,3
+2024-03-10,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-03-10,2024,3
+2024-03-17,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-03-17,2024,3
+2024-03-24,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-03-24,2024,3
+2024-03-31,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-03-31,2024,3
+2024-04-07,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-04-07,2024,4
+2024-04-14,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-04-14,2024,4
+2024-04-21,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-04-21,2024,4
+2024-04-28,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-04-28,2024,4
+2024-05-05,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-05-05,2024,5
+2024-05-12,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-05-12,2024,5
+2024-05-19,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-05-19,2024,5
+2024-05-26,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-05-26,2024,5
+2024-06-02,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-06-02,2024,6
+2024-06-09,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-06-09,2024,6
+2024-06-16,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-06-16,2024,6
+2024-06-23,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-06-23,2024,6
+2024-06-30,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-06-30,2024,6
+2024-07-07,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-07-07,2024,7
+2024-07-14,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-07-14,2024,7
+2024-07-21,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-07-21,2024,7
+2024-07-28,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-07-28,2024,7
+2024-08-04,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-08-04,2024,8
+2024-08-11,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-08-11,2024,8
+2024-08-18,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-08-18,2024,8
+2024-08-25,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-08-25,2024,8
+2024-09-01,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-09-01,2024,9
+2024-09-08,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-09-08,2024,9
+2024-09-15,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-09-15,2024,9
+2024-09-22,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-09-22,2024,9
+2024-09-29,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-09-29,2024,9
+2024-10-06,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-10-06,2024,10
+2024-10-13,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-10-13,2024,10
+2024-10-20,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-10-20,2024,10
+2024-10-27,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-10-27,2024,10
+2024-11-03,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-11-03,2024,11
+2024-11-10,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-11-10,2024,11
+2024-11-17,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-11-17,2024,11
+2024-11-24,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-11-24,2024,11
+2024-12-01,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-12-01,2024,12
+2024-12-08,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-12-08,2024,12
+2024-12-15,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-12-15,2024,12
+2024-12-22,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-12-22,2024,12
+2024-12-29,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2024-12-29,2024,12
+2025-01-05,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-01-05,2025,1
+2025-01-12,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-01-12,2025,1
+2025-01-19,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-01-19,2025,1
+2025-01-26,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-01-26,2025,1
+2025-02-02,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-02-02,2025,2
+2025-02-09,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-02-09,2025,2
+2025-02-16,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-02-16,2025,2
+2025-02-23,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-02-23,2025,2
+2025-03-02,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-03-02,2025,3
+2025-03-09,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-03-09,2025,3
+2025-03-16,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-03-16,2025,3
+2025-03-23,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-03-23,2025,3
+2025-03-30,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-03-30,2025,3
+2025-04-06,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-04-06,2025,4
+2025-04-13,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-04-13,2025,4
+2025-04-20,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-04-20,2025,4
+2025-04-27,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-04-27,2025,4
+2025-05-04,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-05-04,2025,5
+2025-05-11,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-05-11,2025,5
+2025-05-18,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-05-18,2025,5
+2025-05-25,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-05-25,2025,5
+2025-06-01,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-06-01,2025,6
+2025-06-08,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-06-08,2025,6
+2025-06-15,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-06-15,2025,6
+2025-06-22,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-06-22,2025,6
+2025-06-29,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-06-29,2025,6
+2025-07-06,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-07-06,2025,7
+2025-07-13,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-07-13,2025,7
+2025-07-20,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-07-20,2025,7
+2025-07-27,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-07-27,2025,7
+2025-08-03,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-08-03,2025,8
+2025-08-10,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-08-10,2025,8
+2025-08-17,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-08-17,2025,8
+2025-08-24,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-08-24,2025,8
+2025-08-31,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-08-31,2025,8
+2025-09-07,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-09-07,2025,9
+2025-09-14,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-09-14,2025,9
+2025-09-21,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-09-21,2025,9
+2025-09-28,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-09-28,2025,9
+2025-10-05,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-10-05,2025,10
+2025-10-12,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-10-12,2025,10
+2025-10-19,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-10-19,2025,10
+2025-10-26,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-10-26,2025,10
+2025-11-02,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-11-02,2025,11
+2025-11-09,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-11-09,2025,11
+2025-11-16,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-11-16,2025,11
+2025-11-23,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-11-23,2025,11
+2025-11-30,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-11-30,2025,11
+2025-12-07,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-12-07,2025,12
+2025-12-14,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-12-14,2025,12
+2025-12-21,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-12-21,2025,12
+2025-12-28,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2025-12-28,2025,12
+2026-01-04,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-01-04,2026,1
+2026-01-11,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-01-11,2026,1
+2026-01-18,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-01-18,2026,1
+2026-01-25,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-01-25,2026,1
+2026-02-01,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-02-01,2026,2
+2026-02-08,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-02-08,2026,2
+2026-02-15,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-02-15,2026,2
+2026-02-22,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-02-22,2026,2
+2026-03-01,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-03-01,2026,3
+2026-03-08,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-03-08,2026,3
+2026-03-15,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-03-15,2026,3
+2026-03-22,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-03-22,2026,3
+2026-03-29,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-03-29,2026,3
+2026-04-05,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-04-05,2026,4
+2026-04-12,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-04-12,2026,4
+2026-04-19,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-04-19,2026,4
+2026-04-26,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-04-26,2026,4
+2026-05-03,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-05-03,2026,5
+2026-05-10,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-05-10,2026,5
+2026-05-17,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-05-17,2026,5
+2026-05-24,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-05-24,2026,5
+2026-05-31,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-05-31,2026,5
+2026-06-07,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-06-07,2026,6
+2026-06-14,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-06-14,2026,6
+2026-06-21,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-06-21,2026,6
+2026-06-28,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-06-28,2026,6
+2026-07-05,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-07-05,2026,7
+2026-07-12,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-07-12,2026,7
+2026-07-19,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-07-19,2026,7
+2026-07-26,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-07-26,2026,7
+2026-08-02,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-08-02,2026,8
+2026-08-09,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-08-09,2026,8
+2026-08-16,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-08-16,2026,8
+2026-08-23,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-08-23,2026,8
+2026-08-30,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-08-30,2026,8
+2026-09-06,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-09-06,2026,9
+2026-09-13,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-09-13,2026,9
+2026-09-20,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-09-20,2026,9
+2026-09-27,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-09-27,2026,9
+2026-10-04,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-10-04,2026,10
+2026-10-11,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-10-11,2026,10
+2026-10-18,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-10-18,2026,10
+2026-10-25,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-10-25,2026,10
+2026-11-01,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-11-01,2026,11
+2026-11-08,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-11-08,2026,11
+2026-11-15,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-11-15,2026,11
+2026-11-22,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-11-22,2026,11
+2026-11-29,Body bumps.: (India),0,Body bumps,0.0,False,zero_interest,Group1_Core_Demand,2026-11-29,2026,11

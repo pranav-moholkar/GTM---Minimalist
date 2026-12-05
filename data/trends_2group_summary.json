@@ -1,0 +1,333 @@
+[
+  {
+    "group": "Group1_Core_Demand",
+    "timeline_date_min": "2021-12-05",
+    "timeline_date_max": "2026-11-29",
+    "timeline_meta": [
+      "Category: All categories"
+    ],
+    "geo_meta": [
+      "Category: All categories"
+    ],
+    "timeline_stats": [
+      {
+        "keyword": "Back acne",
+        "weeks": 261,
+        "mean": 0.05,
+        "median": 0.0,
+        "std": 0.5,
+        "max": 5.0,
+        "peak_date": "2026-06-28",
+        "zero_weeks": 258,
+        "missing_weeks": 0,
+        "mean_2022_23": 0.04,
+        "mean_2024_26": 0.07
+      },
+      {
+        "keyword": "Body acne",
+        "weeks": 261,
+        "mean": 61.98,
+        "median": 62.0,
+        "std": 14.32,
+        "max": 100.0,
+        "peak_date": "2026-03-08",
+        "zero_weeks": 0,
+        "missing_weeks": 0,
+        "mean_2022_23": 53.87,
+        "mean_2024_26": 68.38
+      },
+      {
+        "keyword": "Body acne spray",
+        "weeks": 261,
+        "mean": 0.02,
+        "median": 0.0,
+        "std": 0.31,
+        "max": 5.0,
+        "peak_date": "2024-11-17",
+        "zero_weeks": 260,
+        "missing_weeks": 0,
+        "mean_2022_23": 0.0,
+        "mean_2024_26": 0.03
+      },
+      {
+        "keyword": "Body bumps",
+        "weeks": 261,
+        "mean": 0.0,
+        "median": 0.0,
+        "std": 0.0,
+        "max": 0.0,
+        "peak_date": "2021-12-05",
+        "zero_weeks": 261,
+        "missing_weeks": 0,
+        "mean_2022_23": 0.0,
+        "mean_2024_26": 0.0
+      },
+      {
+        "keyword": "Salicylic acid body wash",
+        "weeks": 261,
+        "mean": 19.31,
+        "median": 19.0,
+        "std": 8.03,
+        "max": 43.0,
+        "peak_date": "2026-03-08",
+        "zero_weeks": 7,
+        "missing_weeks": 0,
+        "mean_2022_23": 14.58,
+        "mean_2024_26": 23.03
+      }
+    ],
+    "geo_availability": [
+      {
+        "keyword": "Back acne",
+        "total_regions": 36,
+        "observed_regions": 0,
+        "zero_regions": 0,
+        "missing_regions": 34,
+        "top_3_regions": []
+      },
+      {
+        "keyword": "Body acne",
+        "total_regions": 36,
+        "observed_regions": 35,
+        "zero_regions": 0,
+        "missing_regions": 1,
+        "top_3_regions": [
+          [
+            "Andaman and Nicobar Islands",
+            100.0
+          ],
+          [
+            "Daman and Diu",
+            100.0
+          ],
+          [
+            "Dadra and Nagar Haveli",
+            100.0
+          ]
+        ]
+      },
+      {
+        "keyword": "Body acne spray",
+        "total_regions": 36,
+        "observed_regions": 0,
+        "zero_regions": 0,
+        "missing_regions": 36,
+        "top_3_regions": []
+      },
+      {
+        "keyword": "Body bumps",
+        "total_regions": 36,
+        "observed_regions": 0,
+        "zero_regions": 0,
+        "missing_regions": 36,
+        "top_3_regions": []
+      },
+      {
+        "keyword": "Salicylic acid body wash",
+        "total_regions": 36,
+        "observed_regions": 32,
+        "zero_regions": 0,
+        "missing_regions": 4,
+        "top_3_regions": [
+          [
+            "Andhra Pradesh",
+            27.0
+          ],
+          [
+            "Jharkhand",
+            26.0
+          ],
+          [
+            "Madhya Pradesh",
+            26.0
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "group": "Group2_Adjacent_Concerns",
+    "timeline_date_min": "2021-12-05",
+    "timeline_date_max": "2026-11-29",
+    "timeline_meta": [
+      "Category: All categories"
+    ],
+    "geo_meta": [
+      "Category: All categories"
+    ],
+    "timeline_stats": [
+      {
+        "keyword": "Body acne",
+        "weeks": 261,
+        "mean": 16.59,
+        "median": 16.0,
+        "std": 3.81,
+        "max": 27.0,
+        "peak_date": "2026-03-08",
+        "zero_weeks": 0,
+        "missing_weeks": 0,
+        "mean_2022_23": 14.44,
+        "mean_2024_26": 18.29
+      },
+      {
+        "keyword": "Body exfoliation",
+        "weeks": 261,
+        "mean": 0.1,
+        "median": 0.0,
+        "std": 0.37,
+        "max": 3.0,
+        "peak_date": "2026-03-29",
+        "zero_weeks": 240,
+        "missing_weeks": 0,
+        "mean_2022_23": 0.07,
+        "mean_2024_26": 0.12
+      },
+      {
+        "keyword": "Ingrown hair",
+        "weeks": 261,
+        "mean": 6.42,
+        "median": 6.0,
+        "std": 1.1,
+        "max": 11.0,
+        "peak_date": "2024-03-17",
+        "zero_weeks": 0,
+        "missing_weeks": 0,
+        "mean_2022_23": 6.25,
+        "mean_2024_26": 6.58
+      },
+      {
+        "keyword": "Keratosis pilaris",
+        "weeks": 261,
+        "mean": 9.12,
+        "median": 8.0,
+        "std": 5.94,
+        "max": 100.0,
+        "peak_date": "2021-12-26",
+        "zero_weeks": 0,
+        "missing_weeks": 0,
+        "mean_2022_23": 8.77,
+        "mean_2024_26": 8.84
+      },
+      {
+        "keyword": "Strawberry legs",
+        "weeks": 261,
+        "mean": 5.49,
+        "median": 5.0,
+        "std": 2.13,
+        "max": 14.0,
+        "peak_date": "2022-07-03",
+        "zero_weeks": 1,
+        "missing_weeks": 0,
+        "mean_2022_23": 7.13,
+        "mean_2024_26": 4.43
+      }
+    ],
+    "geo_availability": [
+      {
+        "keyword": "Body acne",
+        "total_regions": 36,
+        "observed_regions": 35,
+        "zero_regions": 0,
+        "missing_regions": 1,
+        "top_3_regions": [
+          [
+            "Dadra and Nagar Haveli",
+            100.0
+          ],
+          [
+            "Daman and Diu",
+            100.0
+          ],
+          [
+            "Andaman and Nicobar Islands",
+            65.0
+          ]
+        ]
+      },
+      {
+        "keyword": "Body exfoliation",
+        "total_regions": 36,
+        "observed_regions": 21,
+        "zero_regions": 0,
+        "missing_regions": 15,
+        "top_3_regions": [
+          [
+            "Bihar",
+            2.0
+          ],
+          [
+            "Madhya Pradesh",
+            2.0
+          ],
+          [
+            "Rajasthan",
+            2.0
+          ]
+        ]
+      },
+      {
+        "keyword": "Ingrown hair",
+        "total_regions": 36,
+        "observed_regions": 32,
+        "zero_regions": 0,
+        "missing_regions": 4,
+        "top_3_regions": [
+          [
+            "Goa",
+            24.0
+          ],
+          [
+            "Mizoram",
+            23.0
+          ],
+          [
+            "Jammu and Kashmir",
+            20.0
+          ]
+        ]
+      },
+      {
+        "keyword": "Keratosis pilaris",
+        "total_regions": 36,
+        "observed_regions": 33,
+        "zero_regions": 0,
+        "missing_regions": 3,
+        "top_3_regions": [
+          [
+            "Andaman and Nicobar Islands",
+            35.0
+          ],
+          [
+            "Manipur",
+            32.0
+          ],
+          [
+            "Puducherry",
+            32.0
+          ]
+        ]
+      },
+      {
+        "keyword": "Strawberry legs",
+        "total_regions": 36,
+        "observed_regions": 32,
+        "zero_regions": 0,
+        "missing_regions": 4,
+        "top_3_regions": [
+          [
+            "Chandigarh",
+            19.0
+          ],
+          [
+            "Haryana",
+            19.0
+          ],
+          [
+            "Delhi",
+            18.0
+          ]
+        ]
+      }
+    ]
+  }
+]

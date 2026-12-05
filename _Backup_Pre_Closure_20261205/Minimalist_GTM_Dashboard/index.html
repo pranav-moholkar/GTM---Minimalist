@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minimalist Body Clarifying Spray (100 ml) — GTM Analytics Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-block">
+      <span class="brand-eyebrow">Minimalist · D2C GTM Analytics Suite (Phases 1–7)</span>
+      <span class="brand-title">Body Clarifying Spray (100 ml · 2% Salicylic Acid) — Decision Intelligence</span>
+    </div>
+    <div class="header-badges">
+      <span class="badge badge-obs">Observed Workbook Data</span>
+      <span class="badge badge-pro">Pro-Forma Scenario</span>
+      <span class="badge badge-pen">Primary Fieldwork Pending</span>
+      <span class="badge badge-neu">Source SHA: 49c869b1</span>
+    </div>
+  </header>
+
+  <nav class="nav-wrap" aria-label="Dashboard sections">
+    <div class="tab-list" role="tablist">
+      <button class="tab-btn" role="tab" aria-selected="true" data-tab="exec">1. Executive Overview</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="market">2. Market Analysis</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="competitor">3. Competitor Intelligence</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="customer">4. Customer Insights</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="pricing">5. Pricing Intelligence</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="financial">6. Financial Performance</button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="marketing">7. Marketing Performance</button>
+    </div>
+  </nav>
+
+  <section class="filter-bar" aria-label="Global model controls">
+    <div class="filter-group">
+      <label class="filter-label" for="flt-scenario">Scenario</label>
+      <select id="flt-scenario" class="ctrl-select">
+        <option value="Base" selected>Base (Balanced Cross-Sell)</option>
+        <option value="Conservative">Conservative (Cold Paid Stress)</option>
+        <option value="Optimistic">Optimistic (Organic &amp; CRM Pull)</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label class="filter-label" for="flt-sku">Product / Price Tier</label>
+      <select id="flt-sku" class="ctrl-select">
+        <option value="Solo ₹549" selected>Solo ₹549 MRP (Recommended Anchor)</option>
+        <option value="Solo ₹499">Solo ₹499 MRP (Intro Anchor)</option>
+        <option value="Solo ₹599">Solo ₹599 MRP (Original Brief Ceiling)</option>
+        <option value="Duo PRC003 ₹749">Duo PRC003 ₹749 (Spray + Wash)</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label class="filter-label" for="flt-horizon">Projection Window</label>
+      <select id="flt-horizon" class="ctrl-select">
+        <option value="12" selected>Full Year 1 (M1–M12)</option>
+        <option value="6">H1 Launch (M1–M6)</option>
+        <option value="3">Q1 Sprint (M1–M3)</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label class="filter-label" for="flt-geo">Geography</label>
+      <select id="flt-geo" class="ctrl-select">
+        <option value="India" selected>All India (Trends Geo CSV Pending)</option>
+      </select>
+    </div>
+    <div class="filter-meta" id="global-status-note">
+      Note: Unverified costs &amp; 0/420 survey / ₹0 smoke test are strictly distinguished from observed facts.
+    </div>
+  </section>
+
+  <main id="app-root" class="container"></main>
+
+  <footer class="footer">
+    <span><strong>Source Integrity:</strong> Grounded in Cleaned_GTM_Dataset.xlsx &amp; Phase 2–6 Audited Models (0 synthetic observations; 18% GST &amp; ₹99 escrow excluded from Revenue).</span>
+    <span><a href="../Final_Project_Readme.md">Project README</a> · <a href="../Dashboard_Data_Model.md">Data Model Spec</a> · <a href="../GTM_Strategy_Report.md">Final GTM Report</a></span>
+  </footer>
+
+  <div id="chart-tooltip"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
