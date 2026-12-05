@@ -1,0 +1,8 @@
+arm_id,channel,tested_offer,planned_budget_inr,actual_spend_inr,impressions,reach,cpm_inr,link_clicks,ctr_pct,cpc_inr,landing_page_views,add_to_cart,checkout_initiation,orders,conversion_rate_pct,revenue_ex_gst_inr,cac_inr,roas,contribution_margin_cm1_inr,refundable_deposit_99_count,refundable_deposit_escrow_inr_excl_from_rev,data_status
+TST_A_GS,Google Exact Search,Cell A: ₹499 Solo Spray,4000,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0,Deferred - Pending Approval
+TST_A_META,Meta Reels Targeted,Cell A: ₹499 Solo Spray,2666,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0,Deferred - Pending Approval
+TST_B_GS,Google Exact Search,Cell B: ₹549 Solo Spray (Fixed),4000,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0,Deferred - Pending Approval
+TST_B_META,Meta Reels Targeted,Cell B: ₹549 Solo Spray (Fixed),2667,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0,Deferred - Pending Approval
+TST_C_GS,Google Exact Search,Cell C: PRC003 ₹749 Regimen Duo,4000,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0,Deferred - Pending Approval
+TST_C_META,Meta Reels Targeted,Cell C: PRC003 ₹749 Regimen Duo,2667,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0,Deferred - Pending Approval
+TOTAL_SMOKE,All Channels Subtotal,All 3 Arms (Excl ₹5k Fixed Setup),20000,0,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,0,Deferred - Pending Approval

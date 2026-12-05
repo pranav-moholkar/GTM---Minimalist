@@ -1,0 +1,11 @@
+Assumption_ID,Parameter_Name,Low_Scenario,Base_Scenario,High_Scenario,Unit,Source_Status,Basis_and_Limitation
+SAM_ASM_01,Eligible Urban Online Skincare Buyers,30.0M,45.0M,60.0M,Users,UNVERIFIED ASSUMPTION,"Online skincare buyer sub-pool under India Online BPC (MKT002 ₹52,000 Cr); requires Redseer/1Lattice buyer census"
+SAM_ASM_02,Clinical Truncal Need Rate (Non-Overlapping),15.0%,22.0%,28.2%,Percent,Clinical Anchor (IJDVL 2009),Anchored below JIPMER Indian clinical back-acne rate (28.2% of n=309 acne patients); chest 20.1% excluded to prevent overlap double-counting
+SAM_ASM_03,Active Treatment Category Participation,20.0%,28.0%,35.0%,Percent,UNVERIFIED ASSUMPTION,Share actively purchasing exfoliating BHA body care vs passive/untreated sufferers (41% acne salience context)
+SAM_ASM_04,Leave-On Spray Product Adoption Share,10.0%,16.0%,25.0%,Percent,UNVERIFIED ASSUMPTION,Format adoption above rinse-off washes (70.5x wash gap); requires deferred n=500 survey & paid test
+SAM_ASM_05,Annual Spray Purchase Frequency,1.35x,1.85x,2.50x,Orders / Buyer / Yr,Pro-Forma Scenario Match,Aligned with Phase 5 Financial Model Conservative/Base/Optimistic 12M cohort orders/buyer
+SAM_ASM_06,Net Realized Ex-GST ASP (Solo ₹549),₹395.49,₹418.73,₹441.99,INR Ex-GST,Documented Scenario Pricing,₹549 MRP less 15%/10%/5% promo ÷ 1.18 GST
+SAM_ASM_07,Body-Care Share of MKT005 Derma-Led Pool,10.0%,15.0%,20.0%,Percent,UNVERIFIED ASSUMPTION,"Top-down Path A split of 1Lattice ₹5,900 Cr Skin+Hair derma pool"
+SAM_ASM_08,Acne / KP Share inside Body Derma,25.0%,35.0%,45.0%,Percent,UNVERIFIED ASSUMPTION,Top-down Path A active concern weight; directionally informed by CLN001/002
+SAM_ASM_09,Online Channel Share (1Lattice MKT005),20.0%,27.5%,35.0%,Percent,Sourced Secondary (SRC002),1Lattice reported 20% online derma share in 2025 rising to 35% by 2030
+SAM_ASM_10,Medicated Upgrade Share of Body Lotion (MKT007),3.0%,6.0%,10.0%,Percent,UNVERIFIED ASSUMPTION,Path B active treatment fraction vs 42% moisturizing core (SRC029)
